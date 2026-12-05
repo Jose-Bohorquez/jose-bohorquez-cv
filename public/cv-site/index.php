@@ -25,8 +25,6 @@ $rutaPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '';
 $ruta  = strtolower(trim($rutaPath, '/'));
 $param = strtolower($_GET['perfil'] ?? '');
 $fijado = in_array($ruta, $keys, true) ? $ruta : (in_array($param, $keys, true) ? $param : null);
-// Con un solo perfil habilitado el sitio se comporta como enlace directo a ese perfil.
-if (!$fijado && count($habil) === 1) { $fijado = $habil[0]['key']; }
 
 $map = [];
 foreach ($habil as $p) { $map[$p['key']] = $p['sub'] ?? $p['titulo']; }
@@ -222,7 +220,7 @@ $tituloFijado = $fijado ? ($map[$fijado] ?? '') : '';
   <p class="vacio">La hoja de vida no está disponible por el momento.</p>
 <?php else: ?>
 
-  <section id="paso-perfil"<?= ($fijado || count($habil) === 1) ? ' hidden' : '' ?>>
+  <section id="paso-perfil"<?= $fijado ? ' hidden' : '' ?>>
     <h2><span class="step">1</span>¿Qué perfil quieres ver?</h2>
     <div class="perfiles">
 <?php foreach ($habil as $p): ?>
