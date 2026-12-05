@@ -30,7 +30,10 @@ Proyecto CV/Portafolio de Jose Bohorquez desplegado en Hostinger.
   - Footer con links a panel admin
 - **Perfiles:** `/fullstack/a4`, `/fullstack/full`, `/qa/a4`, `/analista-qa/a4`, etc.
   - Rewrite automático por .htaccess: `/fullstack/a4` → `/cv-site/cv/fullstack/a4.html`
-- **Panel admin:** `/cv-site/cv/panel/` (login + habilitar/deshabilitar/reordenar perfiles)
+- **Panel admin:** `/cv-site/cv/panel/` 
+  - **Login:** email jose@bohorquez.online + contraseña
+  - **Control:** habilitar/deshabilitar perfiles, reordenar, elegir CV predeterminado
+  - **Agregar:** nuevos perfiles dinámicamente
 - **Web root Hostinger:** `/public/` (configurado en panel)
 
 ## Cambios recientes (2026-12-05)

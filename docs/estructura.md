@@ -19,23 +19,38 @@ Configuración, documentación y grafo. No es servible directamente.
 
 ```
 public/
-├── index.php                 # Selector CV (PHP dinámico)
-├── index.html                # Selector CV (HTML fallback)
-├── cv-site/                  # Proyecto CV completo
-│   ├── index.php
-│   ├── cv/                   # Datos CV
-│   ├── graphify-out/         # Grafo cv-site
-│   └── _secret/              # 🔒 Sensible (no comitear)
-├── cv_bd_06_a4.html          # CV formato A4
-├── cv_bd_06_full.html        # CV full/continuo
-├── cv_bd_*.pdf               # PDFs exportados
-├── alura.pdf                 # Certificado
-├── cv.zip                    # Respaldo
-├── base.txt                  # Datos base
-├── base_cv_bd.html           # Template base
-├── default.php               # Fallback PHP
-├── perfil.jpeg               # Foto perfil
-└── cv_bd_06_full.png         # Preview PNG
+├── index.php                 # Selector CV simple (2 opciones)
+├── index.html                # Selector CV (fallback HTML)
+├── assets/                   # Recursos compartidos
+│   ├── cv-tools.css          # Estilos exportación
+│   └── cv-tools.js           # JavaScript exportación
+├── cv-site/                  # Proyecto CV dinámico
+│   ├── index.php             # Landing con selector perfiles
+│   ├── README.md             # Documentación cv-site
+│   ├── cv/
+│   │   ├── perfiles.json     # Config perfiles (enabled, orden, default)
+│   │   ├── panel_users.json  # Usuarios panel (email, hash)
+│   │   ├── panel/            # Mini-panel admin
+│   │   │   └── index.php     # Login email+contraseña, control perfiles
+│   │   ├── fullstack/        # Perfil Full Stack
+│   │   │   ├── a4.html       # CV formato A4
+│   │   │   └── full.html     # CV continuo (1 hoja)
+│   │   ├── qa/               # Perfil QA Engineer
+│   │   │   ├── a4.html
+│   │   │   └── full.html
+│   │   └── analista-qa/      # Perfil Analista QA
+│   │       ├── a4.html
+│   │       └── full.html
+│   ├── graphify-out/         # Grafo cv-site (lectura)
+│   ├── _secret/              # 🔒 Sensible (no comitear)
+│   │   └── cv_panel_secret.php # Contraseña legacy (si existe)
+│   └── perfil.jpeg           # Foto perfil
+├── cv_bd_06_a4.html          # CV legado formato A4
+├── cv_bd_06_full.html        # CV legado continuo
+├── cv_bd_*.pdf               # PDFs legado
+├── cv.zip                    # Respaldo legado
+├── base.txt, base_cv_bd.html, etc. # Otros archivos legado
+└── .htaccess                 # Rewrite perfiles + seguridad
 ```
 
 ## /scripts — Utilidades
