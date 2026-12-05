@@ -21,6 +21,9 @@ Options -Indexes -MultiViews
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
+  # Panel admin: /cv/panel/ → /cv-site/cv/panel/
+  RewriteRule ^cv/panel(/.*)?$ /cv-site/cv/panel$1 [L,QSA]
+
   # CV-site: /fullstack/a4 → /cv-site/cv/fullstack/a4.html
   RewriteCond %{DOCUMENT_ROOT}/cv-site/cv/$1/$2.html -f
   RewriteRule ^([a-z0-9_-]+)/(a4|full)/?$ /cv-site/cv/$1/$2.html [L,QSA]
