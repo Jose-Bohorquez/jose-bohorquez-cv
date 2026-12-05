@@ -16,6 +16,11 @@ Options -Indexes -MultiViews
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+  # Si es archivo o directorio real, servir directamente
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
   # CV-site: /fullstack/a4 → /cv-site/cv/fullstack/a4.html
   RewriteCond %{DOCUMENT_ROOT}/cv-site/cv/$1/$2.html -f
   RewriteRule ^([a-z0-9_-]+)/(a4|full)/?$ /cv-site/cv/$1/$2.html [L,QSA]
@@ -23,11 +28,6 @@ Options -Indexes -MultiViews
   # CV-site: /fullstack → /cv-site/index.php
   RewriteCond %{DOCUMENT_ROOT}/cv-site/cv/$1 -d
   RewriteRule ^([a-z0-9_-]+)/?$ /cv-site/index.php [L,QSA]
-
-  # Si es archivo o directorio real, servir directamente
-  RewriteCond %{REQUEST_FILENAME} -f
-  RewriteCond %{REQUEST_FILENAME} -d
-  RewriteRule ^ - [L]
 
   # Todo lo demás → index.php (si es necesario)
   # RewriteRule ^(.*)$ index.php?route=$1 [QSA,L]
