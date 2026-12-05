@@ -1,11 +1,14 @@
 <?php
-/* Mini-panel de perfiles de CV: habilitar/deshabilitar, ordenar, elegir cuál sale
-   primero y agregar nuevos perfiles. Escribe cv/perfiles.json. Password simple. */
+/* Panel admin de perfiles CV: login email+contraseña, gestionar perfiles
+   (habilitar/deshabilitar, ordenar, elegir default), agregar nuevos.
+   Autenticación: bcrypt desde panel_users.json. Escribe cv/perfiles.json. */
 session_start();
 
-$SECRET = @include __DIR__ . '/../../../cv_panel_secret.php';
-$HASH   = is_array($SECRET) ? ($SECRET['hash'] ?? '') : '';
-$JSON   = __DIR__ . '/../perfiles.json';
+$USUARIOS_FILE = __DIR__ . '/../panel_users.json';
+$USUARIOS = json_decode(@file_get_contents($USUARIOS_FILE), true);
+$USUARIOS = is_array($USUARIOS) && isset($USUARIOS['usuarios']) ? $USUARIOS['usuarios'] : [];
+
+$JSON = __DIR__ . '/../perfiles.json';
 
 function h($s) { return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8'); }
 
@@ -39,14 +42,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($accion === 'login') {
         check_csrf();
+        $email = strtolower(trim($_POST['email'] ?? ''));
         $pass = $_POST['pass'] ?? '';
-        if ($HASH && password_verify($pass, $HASH)) {
-            $_SESSION['cv_admin'] = true;
+        $user = null;
+        foreach ($USUARIOS as $u) {
+            if (strtolower($u['email'] ?? '') === $email && password_verify($pass, $u['hash'] ?? '')) {
+                $user = $u;
+                break;
+            }
+        }
+        if ($user) {
+            $_SESSION['cv_admin'] = $user['email'];
             session_regenerate_id(true);
             $_SESSION['cv_csrf'] = $CSRF;
             header('Location: ' . strtok($_SERVER['REQUEST_URI'], '?')); exit;
         }
-        $error = 'Contraseña incorrecta.';
+        $error = 'Email o contraseña incorrectos.';
     } elseif ($accion === 'logout') {
         check_csrf();
         $_SESSION = []; session_destroy();
@@ -65,7 +76,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $def = $_POST['default'] ?? ($cfg['default'] ?? '');
         $kps = array_column($cfg['perfiles'], 'key');
         if (in_array($def, $kps, true)) { $cfg['default'] = $def; }
-        $aviso = guardar($JSON, $cfg) ? 'Cambios guardados.' : 'No se pudo escribir perfiles.json.';
+        if (guardar($JSON, $cfg)) {
+            $verify = json_decode(@file_get_contents($JSON), true);
+            if (is_array($verify) && isset($verify['perfiles'])) {
+                $aviso = 'Cambios guardados.';
+            } else {
+                $error = 'Error: archivo guardado pero no válido.';
+            }
+        } else {
+            $error = 'No se pudo escribir perfiles.json.';
+        }
     } elseif ($logueado && $accion === 'agregar') {
         check_csrf();
         $cfg = cargar($JSON);
@@ -107,31 +127,128 @@ $default = $cfg['default'] ?? '';
 <meta name="robots" content="noindex, nofollow">
 <title>Panel CV</title>
 <style>
-  :root { --navy:#2c3e50; --accent:#3498db; --line:#dde3ea; --muted:#66707a; --bg:#eef2f6; --ok:#1e8e4e; --err:#c0392b; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:'Segoe UI',Roboto,Arial,sans-serif; background:var(--bg); color:#2b2f33; padding:24px 16px; line-height:1.45; }
-  .wrap { max-width:720px; margin:0 auto; background:#fff; border-top:6px solid var(--navy); border-radius:8px; box-shadow:0 10px 30px rgba(44,62,80,.1); padding:28px; }
-  h1 { font-size:20px; color:var(--navy); margin-bottom:4px; }
-  .lead { color:var(--muted); font-size:13px; margin-bottom:20px; }
-  .msg { padding:10px 14px; border-radius:6px; font-size:14px; margin-bottom:16px; }
-  .msg.ok { background:#e8f7ee; color:var(--ok); border:1px solid #bce8cd; }
-  .msg.err { background:#fdecea; color:var(--err); border:1px solid #f5c6c0; }
-  table { width:100%; border-collapse:collapse; margin:8px 0 18px; }
-  th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); font-size:14px; vertical-align:middle; }
-  th { font-size:12px; text-transform:uppercase; color:var(--muted); letter-spacing:.04em; }
-  td .k { color:var(--muted); font-size:12px; }
-  input[type=number] { width:64px; padding:6px; border:1px solid var(--line); border-radius:6px; }
-  input[type=text], input[type=password] { width:100%; padding:10px; border:1px solid var(--line); border-radius:6px; font:inherit; }
-  .btn { display:inline-block; font:inherit; font-size:14px; font-weight:600; border-radius:6px; padding:10px 16px; border:2px solid var(--navy); background:var(--navy); color:#fff; cursor:pointer; text-decoration:none; }
-  .btn.sec { background:#fff; color:var(--navy); }
-  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
-  fieldset { border:1px solid var(--line); border-radius:8px; padding:16px; margin-top:20px; }
-  legend { font-size:13px; color:var(--navy); font-weight:600; padding:0 6px; }
-  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
-  label.lbl { display:block; font-size:12px; color:var(--muted); margin-bottom:4px; }
-  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
-  code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12px; }
-  @media (max-width:560px){ .grid2{ grid-template-columns:1fr; } }
+  :root {
+    --navy: #2c3e50;
+    --accent: #0a84ff;
+    --accent-2: #5e5ce6;
+    --line: #dde3ea;
+    --muted: #66707a;
+    --bg: #eef2f6;
+    --ok: #1e8e4e;
+    --err: #c0392b;
+    --glass: rgba(255,255,255,.55);
+    --glass-line: rgba(255,255,255,.65);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: #2b2f33;
+    padding: 24px 16px;
+    line-height: 1.45;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--glass);
+    backdrop-filter: blur(30px) saturate(180%);
+    -webkit-backdrop-filter: blur(30px) saturate(180%);
+    border: 1px solid var(--glass-line);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px -10px rgba(44,62,80,.2);
+    padding: 28px;
+  }
+  h1 { font-size: 20px; color: var(--navy); margin-bottom: 4px; }
+  h2 { font-size: 14px; color: var(--navy); font-weight: 600; margin: 20px 0 12px; }
+  .lead { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+  .msg { padding: 10px 14px; border-radius: 6px; font-size: 14px; margin-bottom: 16px; }
+  .msg.ok { background: #e8f7ee; color: var(--ok); border: 1px solid #bce8cd; }
+  .msg.err { background: #fdecea; color: var(--err); border: 1px solid #f5c6c0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); font-size: 14px; vertical-align: middle; }
+  th { font-size: 12px; text-transform: uppercase; color: var(--muted); letter-spacing: .04em; }
+  td .k { color: var(--muted); font-size: 12px; }
+  input[type=email], input[type=number], input[type=text], input[type=password] {
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font: inherit;
+    background: rgba(255,255,255,.8);
+  }
+  input[type=email], input[type=text], input[type=password] { width: 100%; }
+  input[type=number] { width: 64px; }
+  input[type=email]:focus, input[type=number]:focus, input[type=text]:focus, input[type=password]:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: rgba(255,255,255,.95);
+    box-shadow: 0 0 0 3px rgba(10,132,255,.1);
+  }
+  .btn {
+    display: inline-block;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 10px 16px;
+    border: none;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform .15s, filter .15s;
+  }
+  .btn:hover { filter: brightness(1.05); }
+  .btn:active { transform: scale(.98); }
+  .btn.sec { background: rgba(255,255,255,.65); color: var(--navy); }
+  .btn.sec:hover { background: rgba(255,255,255,.85); }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin-top: 20px; }
+  legend { font-size: 13px; color: var(--navy); font-weight: 600; padding: 0 6px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  label.lbl { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 12px; }
+  .topbar div { flex: 1; }
+  .topbar form { flex-shrink: 0; }
+  .preview-config { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  .preview-config p { font-size: 12px; color: var(--muted); margin-top: 12px; }
+  code { background: rgba(255,255,255,.5); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+  hr { border: none; border-top: 1px solid var(--line); margin: 18px 0; }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 24px 18px; border-radius: 18px; }
+    .grid2 { grid-template-columns: 1fr; }
+    .topbar { flex-direction: column; align-items: flex-start; }
+    .topbar form { align-self: flex-end; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --navy: #f2f5fb;
+      --muted: #9aa5b8;
+      --line: #3a4452;
+      --bg: #0a0e1a;
+      --ok: #4ade80;
+      --err: #f87171;
+      --glass: rgba(28,32,44,.55);
+      --glass-line: rgba(255,255,255,.12);
+    }
+    body { background: linear-gradient(160deg, #0a0e1a 0%, #0d1324 50%, #0a0e1a 100%); }
+    input[type=email], input[type=number], input[type=text], input[type=password] {
+      background: rgba(255,255,255,.08);
+      color: #f2f5fb;
+    }
+    input[type=email]:focus, input[type=number]:focus, input[type=text]:focus, input[type=password]:focus {
+      background: rgba(255,255,255,.12);
+      box-shadow: 0 0 0 3px rgba(111,180,255,.2);
+    }
+    .btn.sec { background: rgba(255,255,255,.08); color: #6fb4ff; }
+    .btn.sec:hover { background: rgba(255,255,255,.12); }
+    code { background: rgba(255,255,255,.08); }
+    .msg.ok { background: rgba(16,185,129,.15); color: #4ade80; border-color: rgba(16,185,129,.3); }
+    .msg.err { background: rgba(248,113,113,.15); color: #f87171; border-color: rgba(248,113,113,.3); }
+  }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
@@ -142,15 +259,41 @@ $default = $cfg['default'] ?? '';
 <?php if (!$logueado): ?>
   <h1>Panel de hojas de vida</h1>
   <p class="lead">Ingresa para gestionar los perfiles.</p>
+
+  <div class="preview-config">
+    <h2>Configuración actual</h2>
+    <table>
+      <thead><tr><th>Perfil</th><th>Estado</th><th>Orden</th><th>Por defecto</th></tr></thead>
+      <tbody>
+<?php foreach ($perfiles as $p): $k = $p['key']; ?>
+        <tr>
+          <td><strong><?= h($p['titulo']) ?></strong></td>
+          <td><?= !empty($p['enabled']) ? '✓ Visible' : '✗ Oculto' ?></td>
+          <td><?= (int)($p['orden'] ?? 1) ?></td>
+          <td><?= $default === $k ? '★ Sí' : '—' ?></td>
+        </tr>
+<?php endforeach; ?>
+      </tbody>
+    </table>
+    <p>Haz login para editar esta configuración.</p>
+  </div>
+
+  <hr>
+
   <form method="post" autocomplete="off">
     <input type="hidden" name="accion" value="login">
     <input type="hidden" name="csrf" value="<?= h($CSRF) ?>">
+    <label class="lbl">Email</label>
+    <div class="row">
+      <input type="email" name="email" autocomplete="email" autofocus required>
+    </div>
     <label class="lbl">Contraseña</label>
     <div class="row">
-      <input type="password" name="pass" autofocus required>
+      <input type="password" name="pass" autocomplete="current-password" required>
       <button class="btn" type="submit">Entrar</button>
     </div>
   </form>
+
 <?php else: ?>
   <div class="topbar">
     <div>
@@ -196,7 +339,7 @@ $default = $cfg['default'] ?? '';
         <div><label class="lbl">Subtítulo (al abrir el perfil)</label><input type="text" name="sub" placeholder="DevOps Engineer"></div>
       </div>
       <button class="btn sec" type="submit">Agregar</button>
-      <p class="lead" style="margin-top:10px">Se crea deshabilitado. Sube sus archivos a <code>/cv/&lt;clave&gt;/a4.html</code> y <code>/cv/&lt;clave&gt;/full.html</code>, luego habilítalo arriba.</p>
+      <p class="lead" style="margin-top: 10px">Se crea deshabilitado. Sube sus archivos a <code>/cv/&lt;clave&gt;/a4.html</code> y <code>/cv/&lt;clave&gt;/full.html</code>, luego habilítalo arriba.</p>
     </form>
   </fieldset>
 <?php endif; ?>
