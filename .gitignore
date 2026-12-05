@@ -1,0 +1,35 @@
+# Secretos
+public/cv-site/_secret/
+*/.env
+*.env.local
+secrets.json
+
+# Archivos sistema
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs
+*.log
+
+# Node (si se usa)
+node_modules/
+package-lock.json
+
+# Archivos temporales
+*.tmp
+.cache/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Compilados/generados
+*.zip
+dist/
+build/
+
+# Grafo (se regenera)
+graphify-out/cache/
