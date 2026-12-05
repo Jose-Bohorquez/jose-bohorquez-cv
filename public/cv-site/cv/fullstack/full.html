@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Desarrollador Full Stack - Jose Julio Bohorquez Delgado</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/cv-tools.css">
+<style>
+    :root {
+        --primary-color: #2c3e50;
+        --secondary-color: #34495e;
+        --accent-color: #3498db;
+        --text-color: #333;
+        --light-text: #666;
+        --border-color: #e0e0e0;
+        --bg-light: #f8f9fa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+        font-family: 'Roboto', Arial, sans-serif;
+        background: #eef2f6;
+        color: var(--text-color);
+        line-height: 1.4;
+        font-size: 11px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .page {
+        width: 210mm;
+        background: white;
+        margin: 20px auto;
+        padding: 24px 30px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        position: relative;
+    }
+
+    .header-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 18px;
+        border-bottom: 3px solid var(--primary-color);
+        padding-bottom: 14px;
+    }
+
+    .photo img {
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--primary-color);
+        margin-bottom: 10px;
+    }
+
+    .name {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--primary-color);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .role {
+        font-size: 12px;
+        color: var(--secondary-color);
+        margin-top: 4px;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+
+    .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 10px;
+        font-size: 10px;
+        color: var(--light-text);
+        flex-wrap: wrap;
+    }
+
+    .section-title {
+        font-weight: 700;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        font-size: 14px;
+        letter-spacing: 1px;
+        color: var(--primary-color);
+        border-bottom: 2px solid var(--border-color);
+        padding-bottom: 5px;
+        text-transform: uppercase;
+        break-after: avoid-page;
+        page-break-after: avoid;
+    }
+
+    .section p {
+        margin-bottom: 9px;
+        text-align: justify;
+    }
+
+    .job-container {
+        border-left: 2px solid var(--border-color);
+        padding-left: 18px;
+        margin-bottom: 8px;
+    }
+
+    .job {
+        position: relative;
+        margin-bottom: 16px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .job::before {
+        content: '';
+        position: absolute;
+        left: -23px;
+        top: 5px;
+        width: 9px;
+        height: 9px;
+        background: var(--primary-color);
+        border-radius: 50%;
+        border: 2px solid white;
+    }
+
+    .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 3px;
+    }
+
+    .company-name {
+        font-weight: 700;
+        font-size: 13px;
+        color: #222;
+    }
+
+    .job-date {
+        font-size: 9.5px;
+        color: var(--light-text);
+        background: var(--bg-light);
+        padding: 2px 7px;
+        border-radius: 12px;
+        font-weight: 500;
+        white-space: nowrap;
+    }
+
+    .job-role {
+        font-style: italic;
+        color: var(--primary-color);
+        font-weight: 600;
+        font-size: 11px;
+        margin-bottom: 6px;
+        display: block;
+    }
+
+    ul {
+        margin-left: 18px;
+        margin-top: 4px;
+    }
+
+    li {
+        margin-bottom: 4px;
+        line-height: 1.4;
+        color: #444;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+    }
+
+    .skill-column {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .skill-block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .skill-category-title {
+        font-weight: 700;
+        font-size: 11px;
+        margin-bottom: 8px;
+        color: var(--secondary-color);
+        border-left: 4px solid var(--primary-color);
+        padding-left: 12px;
+        text-transform: uppercase;
+    }
+
+    .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .skill {
+        background-color: var(--bg-light);
+        color: var(--primary-color);
+        padding: 4px 9px;
+        border-radius: 20px;
+        font-size: 10px;
+        font-weight: 600;
+        border: 1px solid #dee2e6;
+    }
+
+    .edu-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .edu-item {
+        margin-bottom: 14px;
+        border-left: 3px solid #ced4da;
+        padding-left: 12px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .edu-title {
+        font-weight: 700;
+        font-size: 12px;
+        color: #222;
+    }
+
+    .edu-place {
+        font-size: 11px;
+        color: var(--secondary-color);
+        font-weight: 500;
+        display: block;
+        margin-bottom: 3px;
+    }
+
+    .edu-desc {
+        font-size: 10px;
+        color: var(--light-text);
+    }
+
+    .links-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 9px;
+    }
+
+    .link-item {
+        background: var(--bg-light);
+        border: 1px solid #dee2e6;
+        border-radius: 10px;
+        padding: 8px;
+        text-align: center;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .link-item a {
+        color: var(--primary-color);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 10px;
+        display: block;
+    }
+
+    .course-note {
+        margin-top: 12px;
+        font-size: 11px;
+        border-left: 4px solid var(--primary-color);
+        padding-left: 12px;
+        font-weight: 500;
+        break-inside: avoid;
+    }
+
+    .bottom-panels {
+        display: flex;
+        gap: 22px;
+        margin-top: 14px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .languages-panel { flex: 1; }
+    .personal-panel { flex: 2; }
+
+    .language-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .language { font-size: 11px; }
+
+    .bar {
+        height: 5px;
+        background: #eee;
+        margin-top: 5px;
+        border-radius: 3px;
+        overflow: hidden;
+    }
+
+    .bar span {
+        display: block;
+        height: 100%;
+        background: var(--primary-color);
+    }
+
+    .personal-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        font-size: 10px;
+    }
+
+    .personal-grid div b {
+        display: block;
+        color: var(--secondary-color);
+        margin-bottom: 2px;
+    }
+
+    .aficiones-section {
+        margin-top: 16px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border-color);
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .aficiones-content {
+        font-size: 11px;
+        color: var(--light-text);
+        font-style: italic;
+    }
+
+    .print-actions {
+        position: fixed;
+        right: 30px;
+        bottom: 30px;
+        z-index: 100;
+    }
+
+    .print-button {
+        border: none;
+        border-radius: 50px;
+        background: var(--primary-color);
+        color: #fff;
+        padding: 14px 28px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    @page {
+        size: A4;
+        margin: 8mm 0;
+    }
+
+    @media print {
+        body {
+            background: white;
+        }
+
+        .page {
+            margin: 0;
+            box-shadow: none;
+            width: 210mm;
+            padding: 0 30px;
+        }
+
+        .print-actions {
+            display: none;
+        }
+
+        .section-title { margin-top: 12px; margin-bottom: 7px; }
+        .job { margin-bottom: 10px; }
+        li { margin-bottom: 2px; }
+        .edu-item { margin-bottom: 8px; }
+        .skill-column { gap: 10px; }
+        .header-container { margin-bottom: 12px; padding-bottom: 10px; }
+        .edu-grid { row-gap: 0; }
+        body { font-size: 10.5px; }
+        .section p { margin-bottom: 6px; }
+        .links-grid { gap: 6px; }
+        .link-item { padding: 5px; }
+        .bottom-panels { margin-top: 10px; }
+        .aficiones-section { margin-top: 10px; padding-top: 8px; }
+        .edu-desc { display: none; }
+        .edu-item { margin-bottom: 6px; }
+        .skill { padding: 3px 8px; font-size: 9.5px; }
+        .skills-list { gap: 4px; }
+        .skill-category-title { margin-bottom: 5px; }
+        .project { padding: 8px 12px; }
+        .bar { display: none; }
+        .job { break-inside: auto; page-break-inside: auto; }
+        .job-header, .job-role { break-after: avoid; page-break-after: avoid; }
+        .language-container { gap: 4px; }
+        .personal-grid { gap: 6px; }
+    }
+
+    @media screen and (max-width: 900px) {
+        .page {
+            width: auto;
+            min-height: auto;
+            margin: 0 0 18px;
+            padding: 20px 16px 28px;
+        }
+
+        .contact-info,
+        .job-header,
+        .bottom-panels {
+            flex-direction: column;
+        }
+
+        .skills-grid,
+        .edu-grid,
+        .links-grid,
+        .personal-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .print-actions {
+            right: 16px;
+            left: 16px;
+            bottom: 16px;
+        }
+
+        .print-button {
+            width: 100%;
+        }
+    }
+
+    .project {
+        border: 1px solid var(--border-color);
+        border-left: 4px solid var(--accent-color);
+        border-radius: 6px;
+        padding: 10px 14px;
+        background: #fbfcfd;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    .project-header { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:4px; }
+    .project-name { font-weight:700; font-size:12.5px; color:#222; }
+    .status { font-size:9.5px; font-weight:600; color:#1d6fa5; background:#e8f3fb; border:1px solid #c6e1f3; padding:2px 8px; border-radius:12px; white-space:nowrap; }
+    .project-sub { font-size:10px; color:var(--light-text); margin-bottom:4px; display:block; }
+    .skill.key { background:#e8f3fb; border-color:#c6e1f3; color:#1d4f73; }
+    @media screen and (max-width: 900px) { .project-header { flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body data-cv-mode="full" data-cv-perfil="fullstack" data-cv-file="cv_jose_bohorquez_analista_qa">
+
+<div class="print-actions">
+    <button class="print-button" type="button" data-export>📄 Exportar una sola hoja (Full PDF)</button>
+</div>
+
+<div class="page" id="cv-content">
+    <div class="header-container">
+        <div class="photo"><img src="/perfil.jpeg" alt="Jose Julio Bohorquez Delgado"></div>
+        <div class="name">Jose Julio Bohorquez Delgado</div>
+        <div class="role">Analista QA | QA Tester | Pruebas manuales y automatizadas</div>
+        <div class="contact-info">
+            <span>📍 Bogotá, Colombia</span>
+            <span>📧 josejbohorquezd@gmail.com</span>
+            <span>📱 +57 317 8773186</span>
+            <span>🔗 jose-bohorquez.online</span>
+            <span>💻 github.com/Jose-Bohorquez</span>
+        </div>
+    </div>
+
+    <div class="section-title" style="margin-top:0">Perfil Profesional</div>
+    <div class="section">
+        <p>Analista QA con más de 4 años en desarrollo y pruebas de software, especializado en <b>pruebas manuales y automatizadas</b> de aplicaciones web, backend, APIs REST y bots conversacionales. Diseño y ejecuto casos de prueba funcionales, de regresión, exploratorios y de integración que cubren camino feliz y casos límite; valido APIs con <b>Postman</b> mediante scripts en JavaScript (códigos de respuesta, contenido JSON y tiempos), contrasto datos con <b>SQL</b> y automatizo verificaciones con <b>Selenium</b> y Python.</p>
+        <p>Mi base como desarrollador me permite entender dónde se rompe el sistema y hablar el mismo idioma que el equipo de Dev: identifico fallas de control de acceso, autenticación inconsistente y riesgos <b>OWASP Top 10</b>, y reporto hallazgos con evidencia, pasos de reproducción y severidad clara. Experiencia en entornos críticos de atención al usuario, integraciones y cloud (AWS, Azure, GCP), trabajando bajo Scrum y Kanban.</p>
+    </div>
+
+    <div class="section-title">Experiencia Laboral</div>
+    <div class="job-container">
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Servitelecomunicaciones S.A.S. (Servitel)</span>
+                <span class="job-date">dic. 2025 - Actualidad</span>
+            </div>
+            <span class="job-role">Mid Developer — QA e integraciones</span>
+            <ul>
+                <li>Diseño y ejecución de <b>casos de prueba funcionales, de regresión y exploratorios</b> para bots de autogestión en Genesys Cloud integrados con WhatsApp, cubriendo camino feliz y casos límite (entradas inválidas, sesiones expiradas, tiempos de espera).</li>
+                <li>Pruebas de integración de <b>APIs REST</b> con <b>Postman</b>: scripts en JavaScript para validar códigos HTTP, estructura y valores del JSON y tiempos de respuesta; uso de entornos y variables para encadenar autenticación y peticiones.</li>
+                <li>Validación de datos con consultas <b>SQL</b> en PostgreSQL, contrastando respuestas de las APIs y registros de los bots con la base de datos.</li>
+                <li>Plan de verificación técnica y pruebas de regresión para la <b>migración del tenant de Genesys Cloud CX</b> (troncales de telefonía, edges y SBC virtualizados) en la fase de Go Live.</li>
+                <li>Revisión de <b>control de acceso</b>: pruebas de endpoints con y sin autenticación, y gestión de usuarios, roles y permisos en AWS, Azure y Google Cloud.</li>
+                <li>Automatización de verificaciones repetitivas con <b>Python y Selenium</b>, integradas con Active Directory y GLPI.</li>
+                <li>Reporte y seguimiento de incidencias en <b>GLPI</b> con evidencia, pasos de reproducción y severidad.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Alianza Temporales</span>
+                <span class="job-date">nov. 2024 - nov. 2025</span>
+            </div>
+            <span class="job-role">Desarrollador de Software Full Stack Middle — calidad</span>
+            <ul>
+                <li>Pruebas funcionales y de regresión de bots de autogestión en <b>Genesys Cloud</b> y soluciones a medida antes de cada liberación, validando los flujos con el área operativa.</li>
+                <li>Auditorías de calidad de código con <b>SonarQube</b>: identificación y seguimiento de vulnerabilidades, <i>code smells</i> y deuda técnica junto al equipo de desarrollo.</li>
+                <li>Scripts en <b>Python/Selenium</b> para automatizar verificaciones web y validar la integridad y consistencia de los datos recolectados.</li>
+                <li>Análisis de incidentes de producción y documentación de causa raíz y pasos de reproducción.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Agenxi (Florida, EE. UU. - Remoto)</span>
+                <span class="job-date">ago. 2024 - oct. 2024</span>
+            </div>
+            <span class="job-role">Desarrollador Full Stack Middle</span>
+            <ul>
+                <li>Pruebas funcionales de los módulos de una plataforma publicitaria en Laravel y Livewire antes de cada entrega.</li>
+                <li>Pruebas <b>cross-browser y responsive</b> (desktop, tablet y móvil) contra los diseños aprobados en Figma.</li>
+                <li>Verificación del rendimiento de la aplicación en producción y seguimiento de las optimizaciones.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Ingenios SAS</span>
+                <span class="job-date">may. 2024 - jul. 2024</span>
+            </div>
+            <span class="job-role">Desarrollador Full Stack Middle (Servicios)</span>
+            <ul>
+                <li>Pruebas funcionales de más de 10 aplicaciones web antes de su entrega al cliente.</li>
+                <li><b>Pruebas de rendimiento</b> y medición: reducción de tiempos de carga en un 30% e inactividad del sistema en un 25%.</li>
+                <li>Revisión de protocolos de seguridad en las aplicaciones entregadas.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Esri Colombia</span>
+                <span class="job-date">jun. 2023 - abr. 2024</span>
+            </div>
+            <span class="job-role">Programador de Software Full Stack (Practicante) — QA</span>
+            <ul>
+                <li><b>Responsable del aseguramiento de calidad</b> de más de 35 sitios SharePoint para entidades gubernamentales y grandes empresas: definición de estándares de calidad y auditorías periódicas.</li>
+                <li>Diseño y documentación de <b>casos de prueba</b>; ejecución de pruebas funcionales, de usabilidad y de rendimiento; reporte de hallazgos y verificación de correcciones antes de cada entrega.</li>
+                <li>Validación de <b>permisos y seguridad</b> por rol en los sitios, y pruebas de formularios dinámicos con ArcGIS y flujos con PowerApps.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">The Jungle Media (Florida, EE. UU.)</span>
+                <span class="job-date">nov. 2021 - dic. 2022</span>
+            </div>
+            <span class="job-role">Desarrollador Full Stack (Freelance)</span>
+            <ul>
+                <li>Levantamiento de requisitos funcionales y no funcionales como base para el diseño de casos de prueba.</li>
+                <li><b>Pruebas unitarias de caja blanca y caja negra</b> de los módulos de roles, usuarios, clientes, facturación e informes.</li>
+                <li>Validación de cálculos de facturación e informes mediante consultas <b>SQL</b> y elaboración de manuales de usuario.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section-title">Proyecto de Calidad</div>
+    <div class="project">
+        <div class="project-header">
+            <span class="project-name">QA Portfolio: flujo de solicitud de crédito</span>
+            <span class="status">En desarrollo</span>
+        </div>
+        <span class="project-sub">Estrategia de pruebas sobre un formulario web de solicitud de crédito y pagaré</span>
+        <ul>
+            <li>Casos de prueba en <b>Gherkin/BDD</b> para camino feliz y casos límite (datos inválidos, montos fuera de rango, doble envío) y matriz de dispositivos Android/iOS.</li>
+            <li>Suite e2e con <b>Playwright</b> y patrón <b>Page Object</b>, con localizadores estables por rol y <i>data-testid</i>.</li>
+            <li>Colección de <b>Postman</b> con scripts de validación ejecutada con Newman en GitHub Actions; prueba de carga básica con <b>k6</b>.</li>
+            <li>Prueba de <b>concurrencia</b> sobre envíos simultáneos de la misma solicitud y mitigación con claves de idempotencia y bloqueo transaccional.</li>
+        </ul>
+    </div>
+
+    <div class="section-title">Habilidades Técnicas</div>
+    <div class="skills-grid">
+        <div class="skill-column">
+            <div class="skill-block">
+                <div class="skill-category-title">Tipos de Prueba</div>
+                <div class="skills-list">
+                    <span class="skill key">Funcionales</span><span class="skill key">Regresión</span><span class="skill key">Exploratorias</span><span class="skill key">Integración</span><span class="skill">Smoke</span><span class="skill">Usabilidad</span><span class="skill">Rendimiento</span><span class="skill">Cross-browser</span><span class="skill">Unitarias (caja blanca y negra)</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Diseño de Pruebas</div>
+                <div class="skills-list">
+                    <span class="skill key">Casos de prueba</span><span class="skill">Valores límite</span><span class="skill">Partición de equivalencia</span><span class="skill">Matrices de prueba</span><span class="skill">Gestión de defectos</span><span class="skill">Severidad y prioridad</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Pruebas de APIs</div>
+                <div class="skills-list">
+                    <span class="skill key">Postman</span><span class="skill">Scripts JS (pm.test)</span><span class="skill">APIs REST</span><span class="skill">JSON Schema</span><span class="skill">Newman</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Automatización</div>
+                <div class="skills-list">
+                    <span class="skill key">Selenium (Python)</span><span class="skill">Python</span><span class="skill">Git/GitHub</span><span class="skill">CI/CD</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">En práctica (proyecto QA)</div>
+                <div class="skills-list">
+                    <span class="skill">Playwright</span><span class="skill">Page Object Model</span><span class="skill">Gherkin/BDD</span><span class="skill">k6</span>
+                </div>
+            </div>
+        </div>
+        <div class="skill-column">
+            <div class="skill-block">
+                <div class="skill-category-title">Bases de Datos</div>
+                <div class="skills-list">
+                    <span class="skill key">SQL</span><span class="skill">PostgreSQL</span><span class="skill">MySQL</span><span class="skill">MariaDB</span><span class="skill">MongoDB</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Seguridad y Calidad de Código</div>
+                <div class="skills-list">
+                    <span class="skill key">OWASP Top 10</span><span class="skill">Control de acceso</span><span class="skill">Autenticación</span><span class="skill">SonarQube</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Cloud</div>
+                <div class="skills-list">
+                    <span class="skill key">AWS</span><span class="skill">Azure</span><span class="skill">Google Cloud</span><span class="skill">Linux</span><span class="skill">Docker</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Gestión y Metodologías</div>
+                <div class="skills-list">
+                    <span class="skill">Scrum</span><span class="skill">Kanban</span><span class="skill">Jira</span><span class="skill">GLPI</span><span class="skill">Genesys Cloud</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Lenguajes</div>
+                <div class="skills-list">
+                    <span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">PHP</span><span class="skill">Java</span><span class="skill">SQL</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">Educación</div>
+    <div class="edu-grid">
+        <div class="edu-item">
+            <span class="edu-title">Ingeniería de Sistemas</span>
+            <span class="edu-place">Universidad del Tolima (UT) — En curso (2029)</span>
+            <div class="edu-desc">Arquitectura de software, sistemas operativos y programación orientada a objetos.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Tecnólogo en ADSO</span>
+            <span class="edu-place">SENA CEET — 2026</span>
+            <div class="edu-desc">Requisitos funcionales y no funcionales, historias de usuario, diseño UML y pruebas de software.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Ciberseguridad (Certificación Profesional)</span>
+            <span class="edu-place">Google / Coursera y MinTIC / OEA — 2024</span>
+            <div class="edu-desc">Análisis de vulnerabilidades, gestión de accesos y respuesta ante incidentes.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Técnico en Programación</span>
+            <span class="edu-place">SENA CEET — 2024</span>
+            <div class="edu-desc">Fundamentos de programación y desarrollo de aplicaciones web.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Bootcamp Full Stack Development</span>
+            <span class="edu-place">Oracle Next Education + Alura Latam — 2023</span>
+            <div class="edu-desc">Java, Spring Boot y desarrollo Front-end.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Técnico de Sistemas</span>
+            <span class="edu-place">SENA CDM — 2016</span>
+            <div class="edu-desc">Sistemas operativos, servidores y redes.</div>
+        </div>
+    </div>
+
+    <div class="section-title">Enlaces & Certificaciones</div>
+    <div class="links-grid">
+        <div class="link-item"><a href="https://jose-bohorquez.online/" target="_blank">🌐 Portafolio Web</a></div>
+        <div class="link-item"><a href="https://github.com/Jose-Bohorquez" target="_blank">💻 GitHub Profile</a></div>
+        <div class="link-item"><a href="https://coursera.org/share/fffe81c147ef059c9f63a99b83bb2c34" target="_blank">🔐 Cybersecurity Google</a></div>
+        <div class="link-item"><a href="https://www.credly.com/badges/7998e519-dbd7-47ca-8586-9e5776fbb227" target="_blank">🛡️ Genesys Certified</a></div>
+        <div class="link-item"><a href="https://app.aluracursos.com/user/bd567358546/program/6/certificate" target="_blank">🎓 Oracle + Alura</a></div>
+        <div class="link-item"><a href="https://ed.team/u/josejuliobohorquezdelgado/certificados" target="_blank">📜 EdTeam Certs</a></div>
+    </div>
+
+    <div class="course-note"><b>Idiomas:</b> Español (nativo), Inglés (B1 técnico) &nbsp;|&nbsp; <b>Nacionalidad:</b> Colombiano &nbsp;|&nbsp; <b>Disponibilidad:</b> A convenir &nbsp;|&nbsp; <b>Licencia:</b> A2</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="/assets/cv-tools.js"></script>
+</body>
+</html>

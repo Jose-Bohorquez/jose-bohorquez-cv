@@ -1,0 +1,38 @@
+/* cv-tools: estilos exportación CV */
+
+@media screen {
+  [data-export] {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  [data-export]:hover {
+    background: #2980b9;
+  }
+}
+
+@media print {
+  [data-export] {
+    display: none;
+  }
+}
+
+/* A4: márgenes y paginación */
+[data-cv-mode="a4"] #cv-content {
+  page-break-after: always;
+}
+
+[data-cv-mode="a4"] .page-break {
+  page-break-before: always;
+}
+
+/* Full: una sola hoja */
+[data-cv-mode="full"] #cv-content {
+  page-break-after: avoid;
+}
