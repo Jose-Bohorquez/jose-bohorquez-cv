@@ -1,0 +1,29 @@
+{
+  "default": "fullstack",
+  "perfiles": [
+    {
+      "key": "fullstack",
+      "titulo": "Desarrollador Full Stack",
+      "desc": "Desarrollo web, APIs REST, automatización y cloud.",
+      "sub": "Desarrollador Full Stack",
+      "enabled": true,
+      "orden": 1
+    },
+    {
+      "key": "qa",
+      "titulo": "QA Engineer",
+      "desc": "Pruebas funcionales, APIs y automatización, con base de desarrollo.",
+      "sub": "QA Engineer & Desarrollador Full Stack",
+      "enabled": true,
+      "orden": 2
+    },
+    {
+      "key": "analista-qa",
+      "titulo": "Analista QA",
+      "desc": "Pruebas manuales y automatizadas, APIs, SQL y gestión de defectos.",
+      "sub": "Analista QA",
+      "enabled": true,
+      "orden": 3
+    }
+  ]
+}

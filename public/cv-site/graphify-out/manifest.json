@@ -1,0 +1,32 @@
+{
+  "_secret/cv_panel_secret.php": {
+    "mtime": 1793296780.1952078,
+    "seen": 1793298655.8203228,
+    "ast_hash": "cae64bc5dc09e91f54d9e60d5e685ac5",
+    "semantic_hash": "cae64bc5dc09e91f54d9e60d5e685ac5"
+  },
+  "cv/panel/index.php": {
+    "mtime": 1793298096.0200293,
+    "seen": 1793298655.820329,
+    "ast_hash": "59312e7fc11f3e14ef8b9186654e6809",
+    "semantic_hash": "59312e7fc11f3e14ef8b9186654e6809"
+  },
+  "cv/perfiles.json": {
+    "mtime": 1793297098.254049,
+    "seen": 1793298655.8203318,
+    "ast_hash": "ba3c8a05d6f445f04167708d9918e0ad",
+    "semantic_hash": "ba3c8a05d6f445f04167708d9918e0ad"
+  },
+  "index.php": {
+    "mtime": 1793298017.003816,
+    "seen": 1793298655.8203335,
+    "ast_hash": "f62fbb834d07ad3dc6c0311f793db34f",
+    "semantic_hash": "f62fbb834d07ad3dc6c0311f793db34f"
+  },
+  "cv/analista-qa/full.html": {
+    "mtime": 1793296576.0972722,
+    "seen": 1793298655.820335,
+    "ast_hash": "5ef29831aa92e6fbd0535e1057ee95f6",
+    "semantic_hash": "5ef29831aa92e6fbd0535e1057ee95f6"
+  }
+}

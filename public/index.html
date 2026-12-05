@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Jose Julio Bohorquez Delgado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2c3e50;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+        }
+        h1 { margin-bottom: 10px; font-size: 26px; color: #2c3e50; font-weight: 700; }
+        p.subtitle { margin-bottom: 30px; color: #666; font-size: 16px; }
+        .options { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card {
+            border: 2px solid #edf2f7;
+            border-radius: 15px;
+            padding: 25px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card:hover {
+            border-color: #2c3e50;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            background-color: #f8f9fa;
+        }
+        .icon { font-size: 45px; margin-bottom: 15px; }
+        .card h2 { font-size: 18px; margin-bottom: 10px; color: #2c3e50; }
+        .card p { font-size: 13px; margin-bottom: 0; color: #666; line-height: 1.4; }
+        .footer-note { margin-top: 35px; font-size: 12px; color: #999; }
+        @media (max-width: 480px) {
+            .options { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Jose Julio Bohorquez Delgado</h1>
+    <p class="subtitle">Selecciona el formato de CV que deseas visualizar o exportar:</p>
+    
+    <div class="options">
+        <a href="cv_bd_06_a4.html" class="card">
+            <div class="icon">📄</div>
+            <h2>Formato A4</h2>
+            <p>Optimizado para impresión profesional en hojas estándar A4.</p>
+        </a>
+        <a href="cv_bd_06_full.html" class="card">
+            <div class="icon">📱</div>
+            <h2>Full PDF</h2>
+            <p>Ideal para compartir por WhatsApp o LinkedIn en una sola hoja continua.</p>
+        </a>
+    </div>
+    
+    <p class="footer-note">Desarrollado con enfoque en accesibilidad y diseño profesional.</p>
+</div>
+
+</body>
+</html>

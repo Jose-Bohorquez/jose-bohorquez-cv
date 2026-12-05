@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CV - Jose Julio Bohorquez Delgado</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#e0e0e0;
+color:#222;
+line-height:1.55;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.page{
+width:210mm;
+background:white;
+margin:20px auto;
+box-shadow:0 0 12px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+
+.header{
+background:#3b3f8f;
+color:white;
+padding:30px 45px 26px 45px;
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+/* FOTO */
+
+.photo{
+width:100px;
+height:100px;
+border-radius:12px;
+overflow:hidden;
+flex-shrink:0;
+}
+
+.photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* CONTENEDOR TEXTO HEADER */
+
+.header-info{
+flex:1;
+}
+
+.header-inner{
+max-width:720px;
+}
+
+/* NOMBRE */
+
+.name{
+font-size:34px;
+font-weight:700;
+line-height:1.2;
+margin-bottom:6px;
+}
+
+/* CARGO */
+
+.role{
+font-size:15px;
+letter-spacing:3px;
+margin-bottom:10px;
+opacity:0.95;
+}
+
+/* CONTACTO */
+
+.contact{
+font-size:13px;
+opacity:0.9;
+line-height:1.5;
+}
+
+/* LINEA SEPARADORA */
+
+.header-line{
+height:1px;
+background:rgba(255,255,255,0.6);
+margin-top:14px;
+width:85%;
+}
+
+/* TITULOS DE SECCION */
+
+.section-title{
+background:#3b3f8f;
+color:white;
+padding:10px 45px;
+font-weight:bold;
+margin-top:22px;
+letter-spacing:1px;
+font-size:15px;
+}
+
+/* CONTENIDO SECCIONES */
+
+.section{
+padding:24px 45px;
+font-size:14px;
+line-height:1.6;
+page-break-inside:avoid;
+}
+
+/* EXPERIENCIA */
+
+.job{
+margin-bottom:28px;
+page-break-inside:avoid;
+break-inside:avoid;
+}
+
+.job-header{
+display:flex;
+justify-content:space-between;
+font-weight:bold;
+margin-bottom:6px;
+}
+
+.job-role{
+color:#3b3f8f;
+font-weight:bold;
+margin:6px 0 12px 0;
+font-size:15px;
+}
+
+/* HABILIDADES */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin-top:10px;
+}
+
+.skill{
+border:1px solid #3b3f8f;
+padding:6px 11px;
+border-radius:4px;
+font-size:12px;
+background:#f7f7fb;
+}
+
+/* GRID DATOS PERSONALES */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:18px;
+font-size:13px;
+}
+
+/* IDIOMAS */
+
+.language{
+margin-bottom:16px;
+}
+
+.bar{
+height:6px;
+background:#ddd;
+margin-top:5px;
+border-radius:3px;
+overflow:hidden;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:#3b3f8f;
+}
+
+/* LINKS */
+
+.section a{
+color:#3b3f8f;
+text-decoration:none;
+}
+
+.section a:hover{
+text-decoration:underline;
+}
+
+/* CONFIGURACION IMPRESION */
+
+@page{
+size:A4;
+margin:18mm;
+}
+
+@media print{
+
+body{
+background:white;
+}
+
+.page{
+margin:0;
+width:100%;
+box-shadow:none;
+}
+
+.header{
+-webkit-print-color-adjust:exact;
+print-color-adjust:exact;
+}
+
+.section-title{
+-webkit-print-color-adjust:exact;
+print-color-adjust:exact;
+}
+
+.job{
+page-break-inside:avoid;
+break-inside:avoid;
+}
+
+.section{
+page-break-inside:avoid;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<!-- HEADER -->
+
+<div class="header">
+
+<div class="photo">
+<img src="perfil.jpeg">
+</div>
+
+<div class="header-info">
+
+<div class="header-inner">
+
+<div class="name">
+Jose Julio <br>Bohorquez Delgado
+</div>
+
+<div class="role">
+DESARROLLADOR FULL STACK SENIOR
+</div>
+
+<div class="contact">
+Calle 5a #71 D -25 Techo, Bogotá, 110831, Colombia ■ 3178773186 ■ josejbohorquezd@gmail.com
+</div>
+
+<div class="header-line"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SOBRE MI -->
+
+<div class="section-title">
+SOBRE MÍ
+</div>
+
+<div class="section">
+
+<p>
+Soy desarrollador Full Stack Senior, técnico en programación de software, tecnólogo en ADSO y estudiante de ingeniería de sistemas, con más de seis años de experiencia en el diseño, desarrollo e implementación de soluciones de software innovadoras y de alta calidad.
+</p>
+
+<p>
+Mi perfil se distingue por una sólida versatilidad en un amplio rango de lenguajes de programación incluyendo HTML, CSS, JavaScript, PHP, Java, Python, Go, C#, Dart y Flutter, lo que me permite ofrecer soluciones adaptadas a las necesidades específicas de cada proyecto.
+</p>
+
+<p>
+Recientemente he ampliado mis habilidades en el ámbito del BPO y call center automatizando procesos utilizando plataformas como WhatsApp y Genesys Cloud.
+</p>
+
+<p>
+He desarrollado soluciones que mejoran la gestión de usuarios mediante automatización de tareas con Active Directory utilizando Python y Selenium para incrementar la eficiencia operativa.
+</p>
+
+<p>
+En el desarrollo de bots digitales he incorporado inteligencia artificial creando bots conversacionales utilizando tecnologías de texto a voz.
+</p>
+
+<p>
+En automatización avanzada he trabajado con herramientas como n8n y Make integrando VAPI AI para gestionar modelos de inteligencia artificial y construir flujos inteligentes.
+</p>
+
+<p>
+Soy una persona altamente motivada y autodirigida, comprometida con el aprendizaje continuo y la creación de soluciones tecnológicas eficientes, escalables y alineadas con los objetivos del negocio.
+</p>
+
+</div>
+
+
+
+
+<div class="section-title">EXPERIENCIA LABORAL</div>
+
+<div class="section">
+
+<div class="job">
+
+<div class="job-header">
+<div>Global Servitel | Bogotá</div>
+<div>dic. 2025 - Actualidad</div>
+</div>
+
+<div class="job-role">
+Desarrollador de software Full Stack Senior
+</div>
+
+Durante mi experiencia profesional he participado en el análisis, diseño, desarrollo e implementación de soluciones tecnológicas a medida alineadas con los requerimientos técnicos y operativos de distintas áreas del negocio.
+
+He desarrollado aplicaciones y sistemas web robustos utilizando PHP y el framework Laravel implementando arquitecturas MVC, APIs REST y aplicaciones SPA enfocadas en escalabilidad, mantenibilidad y seguridad.
+
+Dentro de estos desarrollos he diseñado módulos completos de gestión administrativa, control de usuarios, auditoría y paneles de administración, así como componentes reutilizables y motores de CRUD dinámicos que optimizan los tiempos de desarrollo.
+
+Uno de los logros más destacados ha sido el diseño e implementación de bots digitales sobre Genesys Cloud integrados con WhatsApp orientados a la autogestión de usuarios para procesos como recuperación de contraseñas, desbloqueo de cuentas y consultas automatizadas.
+
+Estas soluciones fueron integradas con sistemas corporativos clave como Active Directory, GLPI y Moodle permitiendo automatizar procesos de soporte y reducir el volumen de tickets gestionados.
+
+Complementariamente he desarrollado automatizaciones en Python utilizando herramientas como Selenium para automatización web, BeautifulSoup para web scraping y Pandas para análisis y procesamiento de datos.
+
+También he gestionado la administración de servidores Linux tanto en entornos on-premise como en infraestructura AWS realizando despliegue de aplicaciones, configuración de servicios como Apache, Nginx y PostgreSQL.
+
+Dentro del ciclo de desarrollo he aplicado prácticas de desarrollo seguro implementando análisis de código estático con SonarQube para detección temprana de errores y vulnerabilidades.
+
+Mi trabajo también ha involucrado participación en reuniones de análisis funcional, diseño de soluciones, planificación técnica y documentación de sistemas colaborando con equipos multidisciplinarios bajo metodologías ágiles como Scrum y Kanban.
+
+</div>
+
+
+<div class="job">
+
+<div class="job-header">
+<div>Alianza Temporales | Bogotá</div>
+<div>nov. 2024 - nov. 2025</div>
+</div>
+
+<div class="job-role">
+Desarrollador de Software Full Stack Middle
+</div>
+
+Desarrollo de soluciones tecnológicas a medida en función de requerimientos técnicos y operativos de distintas áreas del negocio.
+
+Diseño e implementación de bots digitales sobre Genesys Cloud integrados con WhatsApp para autogestión de usuarios incluyendo recuperación de contraseñas, desbloqueo de cuentas y consultas.
+
+Automatización de procesos internos y externos utilizando Python con herramientas como Selenium para automatización web, BeautifulSoup para web scraping y Pandas para análisis de datos.
+
+Integración de bots y automatizaciones con sistemas corporativos como Active Directory, GLPI y Moodle optimizando procesos de soporte técnico.
+
+Administración de servidores Linux on-premise y en AWS incluyendo despliegue de desarrollos y configuración de servicios como Apache, Nginx y PostgreSQL.
+
+Aplicación de prácticas de desarrollo seguro y mantenible incluyendo análisis de código con SonarQube.
+
+Participación en reuniones de análisis funcional, diseño de soluciones, planificación técnica y documentación de sistemas.
+
+Trabajo colaborativo en equipos multidisciplinarios bajo metodologías ágiles Scrum y Kanban.
+
+</div>
+
+
+<div class="job">
+
+<div class="job-header">
+<div>Agenxi | Florida</div>
+<div>ago. 2024 - oct. 2024</div>
+</div>
+
+<div class="job-role">
+Desarrollador Full Stack Middle
+</div>
+
+Desarrollo completo de una plataforma web para gestión y ejecución de campañas publicitarias utilizando Laravel y Livewire.
+
+Traducción de diseños proporcionados en Figma a interfaces web responsivas asegurando correcta adaptación visual y funcional en distintos dispositivos.
+
+Implementación de funcionalidades para el manejo de contenidos, clientes y servicios de pauta publicitaria.
+
+Integración de componentes dinámicos utilizando Livewire para mejorar la experiencia del usuario sin recargar páginas.
+
+Optimización de rendimiento y aplicación de buenas prácticas de desarrollo para despliegue en producción.
+
+</div>
+
+
+<div class="job">
+
+<div class="job-header">
+<div>Ingenios SAS | Bogotá</div>
+<div>may. 2024 - jul. 2024</div>
+</div>
+
+<div class="job-role">
+Desarrollador Full Stack Middle (Prestación de servicios)
+</div>
+
+Desarrollo de aplicaciones web front-end y back-end.
+
+Creación de aplicaciones escalables desde cero utilizando tecnologías modernas.
+
+Optimización SEO y rendimiento de plataformas web.
+
+Automatización de flujos de trabajo.
+
+Implementación de soluciones orientadas a mejorar la experiencia del usuario y la eficiencia operativa.
+
+</div>
+
+
+<div class="job">
+
+<div class="job-header">
+<div>Esri Colombia | Bogotá</div>
+<div>jun. 2023 - abr. 2024</div>
+</div>
+
+<div class="job-role">
+Programador de software Full Stack (Practicante)
+</div>
+
+Diseño y desarrollo de aproximadamente 35 sitios web y una aplicación cumpliendo con especificaciones de diseño para entidades gubernamentales y grandes empresas en Colombia.
+
+Creación de sitios en SharePoint incluyendo configuración de permisos y ajustes de seguridad.
+
+Desarrollo de páginas personalizadas utilizando HTML, CSS y JavaScript con un promedio de 15 páginas por sitio.
+
+Configuración y gestión de bibliotecas y listas en SharePoint para facilitar almacenamiento y gestión documental.
+
+Integración de soluciones mediante PowerApps para mejorar automatización de procesos internos.
+
+Optimización de rendimiento mediante configuración de Webpack.
+
+Desarrollo de una aplicación para automatización de llenado de formularios internos utilizando la plataforma Esri.
+
+Ejecución de pruebas funcionales y documentación técnica.
+
+</div>
+
+
+<div class="job">
+
+<div class="job-header">
+<div>The Jungle Media (Florida EEUU) | Bogotá</div>
+<div>nov. 2021 - dic. 2022</div>
+</div>
+
+<div class="job-role">
+Desarrollador Full Stack (Freelance)
+</div>
+
+Levantamiento de requisitos funcionales y no funcionales.
+
+Diseño de modelos UML y diagramas de arquitectura.
+
+Diseño de modelos entidad relación (MER) y modelo relacional de bases de datos.
+
+Normalización de bases de datos.
+
+Desarrollo e implementación de aplicaciones web utilizando HTML, CSS, JavaScript, PHP y Bootstrap.
+
+Implementación de pruebas unitarias para asegurar calidad del software.
+
+Instalación y mantenimiento de servidores de aplicaciones y bases de datos.
+
+Despliegue de aplicaciones según plan de implementación establecido.
+
+Elaboración de manuales de usuario y documentación técnica.
+
+</div>
+
+</div>
+
+
+<div class="section-title">EDUCACIÓN</div>
+
+<div class="section">
+
+<b>Universidad del Tolima (UT) | Bogotá DC</b><br>
+Ingeniería de Sistemas — 2029
+
+<br><br>
+
+<b>SENA CEET | Bogotá DC</b><br>
+Tecnólogo en ADSO (Análisis y Desarrollo de Software) — 2026
+
+<br><br>
+
+<b>SENA CEET | Bogotá DC</b><br>
+Técnico en Programación de Software — 2024
+
+<br><br>
+
+<b>Google - Coursera</b><br>
+Certificación Profesional en Ciberseguridad — 2024
+
+<br><br>
+
+<b>Oracle + Alura Latam</b><br>
+Bootcamp Desarrollo de Software (HTML, CSS, JavaScript, Java y Spring Boot) — 2023
+
+<br><br>
+
+<b>SENA CDM | Bogotá</b><br>
+Técnico de Sistemas — 2016
+
+</div>
+
+
+<div class="section-title">ENLACES</div>
+
+<div class="section">
+
+Certificación Genesys Cloud<br>
+https://www.credly.com/badges/7998e519-dbd7-47ca-8586-9e5776fbb227
+
+<br><br>
+
+Certificado Ciberseguridad Google<br>
+https://coursera.org/share/fffe81c147ef059c9f63a99b83bb2c34
+
+<br><br>
+
+Certificado Oracle + Alura<br>
+https://app.aluracursos.com/user/bd567358546/program/6/certificate
+
+<br><br>
+
+Certificados EDteam<br>
+https://ed.team/u/josejuliobohorquezdelgado/certificados
+
+<br><br>
+
+Portafolio<br>
+https://jose-bohorquez.github.io
+
+<br><br>
+
+Perfil GitHub<br>
+https://github.com/Jose-Bohorquez
+
+</div>
+
+
+
+<div class="section-title">HABILIDADES</div>
+
+<div class="section">
+
+<div class="skills">
+
+<!-- Lenguajes -->
+
+<div class="skill">PHP</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">C#</div>
+<div class="skill">Go</div>
+<div class="skill">Dart</div>
+<div class="skill">Bash</div>
+
+<!-- Backend -->
+
+<div class="skill">Laravel</div>
+<div class="skill">Spring Boot</div>
+<div class="skill">Django</div>
+<div class="skill">Node.js</div>
+<div class="skill">REST API</div>
+<div class="skill">MVC Architecture</div>
+
+<!-- Frontend -->
+
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">Bootstrap</div>
+<div class="skill">Tailwind</div>
+<div class="skill">React</div>
+<div class="skill">Angular</div>
+<div class="skill">Vue.js</div>
+
+<!-- Mobile -->
+
+<div class="skill">Flutter</div>
+<div class="skill">Mobile Apps</div>
+
+<!-- Automatización -->
+
+<div class="skill">Selenium</div>
+<div class="skill">BeautifulSoup</div>
+<div class="skill">Pandas</div>
+<div class="skill">Web Scraping</div>
+<div class="skill">Process Automation</div>
+
+<!-- Bots -->
+
+<div class="skill">Genesys Cloud</div>
+<div class="skill">WhatsApp Bots</div>
+<div class="skill">Conversational Bots</div>
+<div class="skill">VAPI AI</div>
+
+<!-- Integraciones -->
+
+<div class="skill">Active Directory</div>
+<div class="skill">GLPI</div>
+<div class="skill">Moodle</div>
+<div class="skill">API Integration</div>
+
+<!-- DevOps -->
+
+<div class="skill">Docker</div>
+<div class="skill">Kubernetes</div>
+<div class="skill">Linux</div>
+<div class="skill">Apache</div>
+<div class="skill">Nginx</div>
+<div class="skill">CI/CD</div>
+
+<!-- Cloud -->
+
+<div class="skill">AWS</div>
+<div class="skill">Google Cloud</div>
+<div class="skill">Microsoft Azure</div>
+
+<!-- Bases de datos -->
+
+<div class="skill">PostgreSQL</div>
+<div class="skill">MySQL</div>
+<div class="skill">MariaDB</div>
+<div class="skill">MongoDB</div>
+
+<!-- Automatización workflows -->
+
+<div class="skill">n8n</div>
+<div class="skill">Make</div>
+
+<!-- Control de versiones -->
+
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+
+<!-- Seguridad -->
+
+<div class="skill">SonarQube</div>
+<div class="skill">Secure Coding</div>
+
+<!-- GIS -->
+
+<div class="skill">ArcGIS</div>
+<div class="skill">SharePoint</div>
+<div class="skill">PowerApps</div>
+
+<!-- Metodologías -->
+
+<div class="skill">Scrum</div>
+<div class="skill">Kanban</div>
+<div class="skill">Agile</div>
+
+</div>
+
+</div>
+
+
+
+
+<div class="section-title">IDIOMAS</div>
+
+<div class="section">
+
+<div class="language">
+Español
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+<div class="language">
+Inglés
+<div class="bar"><span style="width:50%"></span></div>
+</div>
+
+</div>
+
+
+<div class="section-title">DATOS PERSONALES</div>
+
+<div class="section">
+
+<div class="grid">
+
+<div>
+<b>Nacionalidad</b><br>
+Colombiano
+</div>
+
+<div>
+<b>Fecha de nacimiento</b><br>
+17/04/1998
+</div>
+
+<div>
+<b>Estado del Visado</b><br>
+N/A
+</div>
+
+<div>
+<b>Estado Civil</b><br>
+Soltero
+</div>
+
+<div>
+<b>Permiso de conducir</b><br>
+A2
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="section-title">CURSO</div>
+
+<div class="section">
+cyberseguridad | MinTIC — ene. 2024
+</div>
+
+
+
+<div class="section-title">AFICIONES</div>
+
+<div class="section">
+
+En mi tiempo libre lo dedico a estudiar sobre nuevas tecnologías y desarrollar proyectos personales (side projects).
+
+</div>

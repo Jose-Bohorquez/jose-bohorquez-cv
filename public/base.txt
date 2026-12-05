@@ -1,0 +1,350 @@
+CALLE 5A # 71 D-25 TECHO, BOGOTÁ, COLOMBIA, 110831
+JOSEJBOHORQUEZD@GMAIL.COM •
+3178773186
+Jose Julio Bohorquez Delgado
+Desarrollador Full Stack Senior
+EXPERIENCIA LABORAL
+DESARROLLADOR DE SOFTWARE FULL STACK SENIOR
+
+
+
+SOBRE MÍ
+Soy desarrollador full stack Senior, técnico en programacion de software, tecnologo de ADSO y estudiante de ingeniería de sistemas, con más de seis años de experiencia en el diseño, desarrollo e implementación de soluciones de software innovadoras y de alta calidad. Mi perfil se distingue por una sólida versatilidad en un amplio rango de lenguajes de programación, incluyendo HTML, CSS, JavaScript, PHP, Java, Python, Go, C#, Dart y Flutter. Esto me permite ofrecer soluciones adaptadas a las necesidades específicas de cada proyecto.
+Experiencia en Automatización y BPO
+Recientemente, he ampliado mis habilidades en el ámbito del BPO y call center, automatizando procesos utilizando plataformas como WhatsApp y Genesys Cloud. He desarrollado soluciones que mejoran la gestión de usuarios mediante la automatización de tareas con Active Directory, utilizando Python y Selenium para incrementar la eficiencia operativa.
+En el desarrollo de bots digitales, he incorporado inteligencia artificial, creando bots conversacionales que utilizan tecnologías de texto a voz. Esto facilita interacciones más naturales y efectivas con los usuarios.
+Especialización en Automatización y Flujos de Trabajo
+En el ámbito de la automatización, he trabajado con herramientas como n8n y Make, integrando VAPI Al para gestionar modelos de inteligencia artificial en entornos locales y realizar entrenamientos personalizados. Esta experiencia me ha permitido crear flujos de trabajo automatizados que mejoran la productividad y la calidad de los servicios ofrecidos.
+Habilidades Técnicas y Compromiso Profesional
+Poseo sólidos conocimientos en:
+Recopilación de información y análisis de requisitos
+Pruebas unitarias y despliegue de software
+Documentación técnica precisa y comprensible
+Soy una persona altamente motivada y autodirigida, comprometida con el aprendizaje continuo y siempre dispuesta a mantenerme a la vanguardia de los últimos avances tecnológicos. Mi dedicación a la excelencia y mi orientación a resultados garantizan entregas que no solo cumplen, sino que superan las expectativas, aportando valor significativo a cada proyecto.
+
+
+dic. 2025-Actualidad
+Global - Servitel
+Bogotá
+Durante mi experiencia profesional he participado en el análisis, diseño, desarrollo e implementación de soluciones tecnológicas a medida, alineadas con los requerimientos técnicos y operativos de distintas áreas del negocio.
+He desarrollado aplicaciones y sistemas web robustos utilizando PHP y el framework Laravel, implementando arquitecturas MVC, APIs REST y aplicaciones SPA, enfocadas en escalabilidad, mantenibilidad y seguridad. Dentro de estos desarrollos he diseñado módulos completos de gestión administrativa, control de usuarios, auditoría y paneles de administración, así como componentes reutilizables y motores de CRUD dinámicos que optimizan los tiempos de desarrollo y facilitan la evolución de las plataformas.
+Uno de los logros más destacados ha sido el diseño e implementación de bots digitales sobre Genesys Cloud, integrados con WhatsApp, orientados a la autogestión de usuarios para procesos como recuperación de contraseñas, desbloqueo de cuentas y consultas automatizadas.
+Estas soluciones fueron integradas con sistemas corporativos clave como Active Directory, GLPI y Moodle, permitiendo automatizar procesos de soporte y reducir significativamente el volumen de tickets gestionados en GLPI. Complementariamente, he desarrollado automatizaciones en Python para optimizar procesos internos y externos, utilizando herramientas como Selenium para
+automatización web, BeautifulSoup para web scraping y Pandas para análisis y procesamiento de datos, lo que ha permitido mejorar la eficiencia operativa y la disponibilidad de información para la toma de decisiones. En paralelo, he gestionado la administración integral de servidores Linux, tanto en entornos on-premise como en infraestructura AWS, realizando despliegue de aplicaciones, configuración de servicios como Apache, Nginx y PostgreSQL, así como tareas de monitoreo, optimización de rendimiento y mantenimiento de la infraestructura tecnológica. Dentro del ciclo de desarrollo también he aplicado prácticas de desarrollo seguro y mantenible, implementando análisis de código estático con SonarQube para la detección temprana de errores, vulnerabilidades y oportunidades de mejora en la calidad del software. Adicionalmente, he participado en la parametrización y gestión de plataformas institucionales como GLPI y Moodle, adaptándolas a los procesos y necesidades específicas de la organización, así como en el desarrollo de integraciones entre diferentes sistemas empresariales mediante APIs y automatizaciones.
+Mi trabajo también ha involucrado una participación activa en reuniones de análisis funcional, diseño de soluciones, planificación técnica y documentación de sistemas, colaborando con equipos multidisciplinarios bajo metodologías ágiles como Scrum y Kanban,
+lo que ha permitido entregar soluciones tecnológicas eficientes, escalables y alineadas con los objetivos del negocio.
+
+
+
+
+
+DESARROLLADOR DE SOFTWARE FULL STACK MIDDLE
+nov. 2024 - nov. 2025
+Alianza Temporales
+Bogotá DC
+Funciones y logros destacados:
+Desarrollo de soluciones a medida en función de requerimientos técnicos y operativos de distintas áreas del negocio.
+Diseño e implementación de bots digitales sobre Genesys Cloud, integrados con WhatsApp, para autogestión de usuarios:
+recuperación de contraseñas, desbloqueo de cuentas y consultas, reduciendo significativamente el volumen de tickets en GLPI.
+Automatización de procesos internos y externos utilizando Python, con herramientas como Selenium (automatización web), BeautifulSoup (web scraping) y Pandas (análisis de datos).
+Integración de bots y automatizaciones con sistemas clave como Active Directory, GLPI y Moodle, optimizando el soporte técnico y educativo.
+Administración completa de servidores Linux (on-premise y en AWS), incluyendo despliegue de desarrollos, configuración de servicios (Apache, Nginx, PostgreSQL), tuning y monitoreo.
+Aplicación de prácticas de desarrollo seguro y mantenible, incluyendo análisis de código estático con SonarQube para detección temprana de errores, vulnerabilidades y mejoras en la calidad del código.
+Parametrización y gestión de plataformas como GLPI y Moodle, adaptándolas a los procesos y necesidades de la organización.
+Participación activa en reuniones de análisis, diseño de soluciones, planificación técnica y documentación de sistemas desarrollados.
+Colaboración con equipos multidisciplinarios en entornos ágiles (Scrum/Kanban), asegurando entregas eficientes y de calidad.
+DESARROLLADOR DE SOFTWARE FULL STACK MIDLLE
+ago. 2024 oct. 2024
+Agenxi
+florida
+Funciones y logros:
+Desarrollo completo de una plataforma web para gestión y ejecución de campañas publicitarias para una agencia creativa, utilizando Laravel y Livewire.
+Traducción de diseños proporcionados en Figma a interfaces web responsivas, asegurando la correcta adaptación visual y funcional en distintos dispositivos (desktop, tablet, móvil).
+Implementación de funcionalidades para el manejo de contenidos, clientes, servicios de pauta y flujos de trabajo internos de la agencia.
+Integración de componentes dinámicos con Livewire para mejorar la experiencia de usuario sin recargar la página.
+Coordinación directa con diseñadores y líderes de proyecto en un entorno colaborativo remoto, gestionando entregas bajo cronogramas definidos.
+Optimización de rendimiento, buenas prácticas de desarrollo y despliegue del sitio en entorno de producción.
+
+
+
+
+
+
+DESARROLLADOR FULL STACK MIDDLE (PRESTACION DE SERVICIOS)
+may. 2024 - jul. 2024
+Ingenios SAS
+Bogotá
+Full Stack Pro versátil con 5+ años de codificación práctica.
+Experto en tareas de desarrollo front-end y back-end
+Aumento del tráfico del sitio en un 20% con características de vanguardia.
+Dominio de HTML, CSS, JavaScript, PHP, React, Node.js y más.
+Creación de 10+ aplicaciones escalables desde cero.
+Aumento del tráfico del sitio en un 150% a través de SEO.
+Lideré un equipo de 5 desarrolladores, asegurando la entrega oportuna.
+Flujos de trabajo optimizados, aumentando la productividad en un 30%,
+Diseños responsivos creados que mejoran la experiencia móvil.
+Implementación de protocolos de seguridad robustos para la seguridad de los datos.
+Lideré proyectos en equipo, asegurando la entrega oportuna y de calidad.
+Solucionador proactivo de problemas, reduciendo el tiempo de inactividad en un 25%.
+Aprendizaje continuo, manteniéndose a la vanguardia de las últimas tendencias tecnológicas.
+Reducción del tiempo de carga en un 30% con código optimizado.
+Dominio de técnicas de diseño adaptables a dispositivos móviles.
+Flujos de trabajo automatizados, aumentando la productividad en un 20%.
+Experto en metodologías ágiles y relaciones con clientes.
+
+
+
+
+
+
+
+PROGRAMADOR DE SOFTWARE FULL STACK (PRACTICANTE)
+jun. 2023 abr. 2024
+Esri Colombia
+Bogotá
+Responsabilidades: - Diseño y desarrollo de aproximadamente 35 sitios web y una aplicación, cumpliendo con las especificaciones de diseño para entidades gubernamentales y grandes empresas en Colombia.
+Creación de sitios en SharePoint, incluyendo la configuración de permisos y ajustes de seguridad.
+- Desarrollo de páginas personalizadas utilizando HTML, CSS y JavaScript, con un promedio de 15 páginas por cada sitio implementado.
+Configuración y gestión de bibliotecas y listas en SharePoint para facilitar el almacenamiento y gestión de documentos y datos.
+-
+Integración y personalización de soluciones mediante PowerApps para mejorar la automatización de procesos internos.
+Edición y configuración de webpacks para optimizar el rendimiento y la carga de cada página del sitio.
+Gestión de contenido multimedia (imágenes, videos), textos, botones y URLs dentro de las páginas para garantizar una experiencia de usuario óptima.
+- Implementación de redirecciones y pruebas exhaustivas para asegurar la calidad y funcionalidad del sitio antes de la publicación.
+Desarrollo de una aplicación para la automatización del llenado de formularios internos utilizando la plataforma Esri.
+Aseguramiento de Calidad (QA):
+Definición e implementación de estándares de calidad para el desarrollo y la entrega de sitios web y aplicaciones.
+Ejecución de pruebas funcionales, de usabilidad y de rendimiento para identificar y corregir errores antes de la publicación.
+Documentación de casos de prueba y resultados de pruebas para asegurar el cumplimiento de los requisitos del cliente.
+Realización de auditorías de calidad periódicas para evaluar y mejorar los procesos de desarrollo. - Colaboración con equipos de
+desarrollo y diseño para incorporar retroalimentación y mejoras continuas en los proyectos.
+Diseño y desarrollo de aproximadamente 35 sitios web y una aplicación, cumpliendo con las especificaciones de diseño para entidades gubernamentales y grandes empresas en Colombia.
+Creación de sitios en SharePoint, incluyendo la configuración de permisos y ajustes de seguridad.
+Desarrollo de páginas personalizadas utilizando HTML, CSS y JavaScript, con un promedio de 15 páginas por cada sitio implementado.
+Configuración y gestión de bibliotecas y listas en SharePoint para facilitar el almacenamiento y gestión de documentos y datos.
+Integración y personalización de soluciones mediante PowerApps para mejorar la automatización de procesos internos.
+Edición y configuración de webpacks para optimizar el rendimiento y la carga de cada página del sitio.
+Gestión de contenido multimedia (imágenes, videos), textos, botones, y URLs dentro de las páginas para garantizar una experiencia de usuario óptima.
+Implementación de redirecciones y pruebas exhaustivas para asegurar la calidad y funcionalidad del sitio antes de la publicación.
+Desarrollo de una aplicación para la automatización del llenado de formularios internos utilizando la plataforma Esri.
+Suite Tecnológica:
+Office365 (incluyendo SharePoint, OneDrive, Teams, Lists)
+Esri (ArcGIS para la automatización de formularios)
+Herramientas y Tecnologías Utilizadas:
+SharePoint: Configuración avanzada de sitios, bibliotecas y listas.
+PowerApps: Desarrollo de aplicaciones para la automatización de procesos.
+HTML, CSS, JavaScript: Desarrollo front-end para personalización y funcionalidad de sitios.
+Esri: Integración y desarrollo de soluciones para optimización de formularios.
+Microsoft Office Suite: Uso avanzado de Excel para la gestión de datos y reporting.
+
+
+
+
+
+
+DESARROLLADOR FULL STACK (FREELANCE)
+nov. 2021-dic. 2022
+The Jungle Media (florida EEUU)
+Bogotá
+Responsabilidades:
+Levantamiento y recolección de requisitos funcionales y no funcionales.
+Diseño de casos de uso, objetos y clases utilizando UML para la definición de la arquitectura del sistema.
+Diseño y realización del modelo entidad-relación (MER) y del modelo relacional (MR).
+Normalización del modelo relacional para optimizar la estructura de la base de datos.
+Desarrollo, implementación y despliegue de la base de datos utilizando sentencias DDL y DML.
+Creación y mantenimiento del diccionario de datos para la documentación del sistema.
+Creación de mockups y diseño de la interfaz gráfica principal del sitio web utilizando HTML, CSS, JavaScript y Bootstrap 4.
+Diseño, desarrollo, implementación y despliegue del software siguiendo la arquitectura propuesta y las buenas prácticas de
+programación en los módulos de roles, usuarios, clientes, vehículos, correos, facturación e informes.
+Realización de pruebas unitarias (caja blanca y caja negra) para asegurar la calidad del software desarrollado.
+Instalación, configuración y mantenimiento del servidor de aplicaciones y del servidor de bases de datos.
+Despliegue y puesta en funcionamiento de la aplicación según el plan de implementación establecido.
+Elaboración y entrega del manual de usuario conforme a normativas y procedimientos establecidos.
+Suite Tecnológica:
+PHP 7.3, Node.js 10.24.1
+Bootstrap 3.4.1
+Herramientas Utilizadas:
+Diseño: Figma, StarUML
+Editores de código: Visual Studio Code, Sublime Text 3, Atom
+SGBD: MySQL, HeidiSQL, MariaDB, MySQL Workbench, PhpMyAdmin
+Sistemas Operativos: GNU-Linux, Windows
+Servidores: XAMPP, WAMP, LAMP, Laragon
+
+
+
+
+
+
+EDUCACIÓN
+INGENIERIA DE SISTEMAS
+ene. 2029
+Bogotá DC
+Universidad Del Tolima (UT)
+Formación en desarrollo de soluciones tecnológicas y sistemas de información.
+Conocimientos en programación, bases de datos y análisis de sistemas.
+Habilidades en gestión de proyectos y trabajo en equipo.
+TECNÓLOGO EN ADSO (ANÁLISIS Y DESARROLLO DE SOFTWARE) SENA CEET (centro de electricidad, electronica y telecomunicaciones)
+ene. 2026 Bogotá DC
+Habilidades Destacadas
+Análisis y Planificación de Proyectos: He participado en la planificación y análisis de requisitos, elaborando mapas de procesos (BPMN), técnicas de recolección de información y análisis estadístico descriptivo. También he trabajado con requerimientos funcionales y no funcionales a través de historias de usuario utilizando metodologías ágiles como Scrum.
+Diseño y Arquitectura del Sistema: Durante mis proyectos, he creado diversos diagramas, tales como diagramas de clases y de despliegue, utilizando estándares UML, así como el desarrollo de prototipos navegables con tecnologías front-end como HTML, CSS y frameworks modernos (Bootstrap, Angular, Vue.js).
+Desarrollo Backend y Base de Datos: He desarrollado bases de datos utilizando Schema Validation en MongoDB, implementando operaciones CRUD y configurando esquemas de seguridad que incluyen la encriptación de contraseñas. Además, implementé APIs REST de forma segura, asegurando la conexión entre el front-end y la base de datos.
+Pruebas y Despliegue: He llevado a cabo pruebas de software y elaborado planes de instalación, respaldo y migración. La documentación de instalación, técnica y de usuario también ha sido parte fundamental de mis entregas.
+Trabajo en Equipo y Adaptabilidad: Tengo una destacada capacidad para trabajar en equipo y adaptarme a entornos dinámicos, utilizando metodologías ágiles que facilitan la colaboración efectiva y la orientación a resultados.
+TECNICO EN PROGRAMACION DE SOFTWARE
+SENA CEET (centro de electricidad, electronica y telecomunicaciones)
+ene. 2024 Bogotá DC
+Desarrollé una aplicación full-stack como proyecto final
+Dominio de múltiples lenguajes de programación Logré el 5% superior en la clase de desarrollo de software Experto en técnicas de codificación de vanguardia
+TECNICO EN CYBERSEGURIDAD GOOGLE
+ene. 2024
+Google - Coursera
+Bogotá
+Profesional de ciberseguridad certificado por Google
+Dominar las herramientas de seguridad de vanguardia
+Logro del 100% en exámenes clave
+
+
+
+
+
+BOOTCAMP
+ene. 2023
+Oracle - Alura Latam
+Bogotá
+ene. 2016
+Desarrollo de software con HTML, CSS, JavaScript, Java y Spring Boot.
+Dominar HTML, CSS y JS, creando aplicaciones web elegantes
+Dominio de Java y Spring Boot, impulsando la excelencia en el backend
+Graduado de primer nivel en un bootcamp intensivo de desarrollo
+Entrega de proyectos sólidos, mostrando destreza en la pila completa
+TECNICO DE SISTEMAS
+SENA CDM (centro de diseño y metrologia)
+Bogotá
+Perfil Académico:
+Profundo conocimiento en Tecnologia de Sistemas Informáticos con enfoque en sistemas operativos, componentes de hardware y software.
+Experiencia exitosa en la implementación y gestión de proyectos de TI, garantizando la satisfacción del cliente y el cumplimiento de los objetivos establecidos.
+Habilidad demostrada como solucionador de problemas en entornos de tecnología avanzada, resolviendo desafíos complejos con eficiencia y precisión.
+Conocimientos Adicionales:
+Dominio de sistemas operativos incluyendo Windows y GNU/Linux, con experiencia en instalación, configuración y mantenimiento.
+Amplio conocimiento en componentes de hardware informático, abarcando desde procesadores y memoria hasta dispositivos de almacenamiento y redes.
+Experiencia en administración de servidores, incluyendo configuración inicial, gestión de usuarios, y aseguramiento de la disponibilidad y seguridad del sistema.
+Uso experto de herramientas de mantenimiento de sistemas para monitoreo, diagnóstico y optimización del rendimiento.
+Capacidades avanzadas en el mantenimiento preventivo y correctivo de equipos informáticos, asegurando su funcionamiento óptimo y prolongando su vida útil.
+Conocimientos en virtualización y cloud computing, utilizando plataformas como VMware y AWS para mejorar la eficiencia operativa y la escalabilidad de los sistemas.
+Proyectos Destacados:
+Implementación de soluciones de alta disponibilidad y tolerancia a fallos en entornos corporativos, reduciendo significativamente el tiempo de inactividad y mejorando la continuidad del negocio.
+Diseño e implementación de infraestructuras de red seguras, garantizando la integridad y confidencialidad de los datos sensibles de los clientes.
+Colaboración en la migración exitosa de sistemas heredados a nuevas plataformas tecnológicas, optimizando los recursos y mejorando la eficiencia operativa de las organizaciones.
+
+
+
+
+ENLACES
+Genesys Cloud: Professional Certification, Certificado Ciberseguridad, Certificado Oracle Next Educatión + Alura Latam,
+Certificados EdTeam, Portafolio, Perfil GitHub
+
+
+
+
+
+
+HABILIDADES
+Pensamiento crítico para analizar situaciones y tomar decisiones acertadas
+Monitoreo, tuning y optimización de rendimiento de servidores
+Inteligencia emocional para comprender y gestionar las relaciones
+Administración y configuración de plataformas LMS Moodle
+Javascript
+Creatividad e innovación para generar soluciones efectivas
+Ética laboral impecable y compromiso con los objetivos
+Pruebas Unitarias
+Orientación al logro de objetivos y resultados tangibles
+Gestión eficiente del tiempo y organización de tareas
+Google Cloud Platform (GCP)
+Resolución de problemas y toma de decisiones
+Gestión de incidencias y activos con GLPI
+Administración de servidores Linux
+Liderazgo inspirador y motivador
+Trabajo en equipo colaborativo
+Amazon Web Services (AWS)
+Adaptabilidad a nuevos entornos y desafíos
+Comunicación efectiva
+Sharepoint Framework
+Microsoft Azure
+Bash scripting
+Shell scripting
+Power Apps
+PostgreSQL
+power point
+Spring Boot
+Codeigniter
+Kubernetes
+Materialize
+Cassandra
+Sharepoint
+Bootstrap
+GNU linux
+bigQuery
+MongoBD
+Windows
+OneDrive
+ChatGPT
+Symfony
+proxmox
+MariaDB
+Alpine.js
+Tailwind
+Livewire
+FlexBox
+React.js
+Angular
+Node.js
+VAPI AI
+Laravel
+Django
+Python
+Docker
+Next.js
+Teams
+Flutter
+Bulma
+Vue.js
+MAKE
+HTML
+Mysql
+Excel
+Word
+Flask
+MVC NET
+Lists
+Java
+PHP
+Dart
+CSS
+n8n
+GIT
+C#
+
+
+
+
+IDIOMAS
+Español
+Ingles
+DATOS PERSONALES
+Nacionalidad
+Fecha de nacimiento
+Estado del Visado
+Estado Civil
+Permiso de conducir
+Colombiano
+17/04/1998
+N/A
+Soltero
+A2
+CURSO
+CYBERSEGURIDAD
+Min Tic
+ene. 2024
+AFICIONES
+En mi tiempo libre lo dedico a estudiar sobre las nuevas Tecnologías y hacer proyectos pequeños (site Projects)

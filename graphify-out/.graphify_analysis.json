@@ -1,0 +1,35 @@
+{
+  "communities": {
+    "0": [
+      "exportar_cv_lineal",
+      "exportar_cv_lineal_sh__entry"
+    ],
+    "1": [
+      "default"
+    ],
+    "2": [
+      "exportar_lineal"
+    ],
+    "3": [
+      "index"
+    ]
+  },
+  "cohesion": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0
+  },
+  "gods": [
+    {
+      "id": "exportar_cv_lineal_sh__entry",
+      "label": "exportar_cv_lineal.sh script",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

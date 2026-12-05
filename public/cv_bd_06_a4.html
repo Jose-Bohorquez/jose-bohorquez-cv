@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV A4 - Jose Julio Bohorquez Delgado</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --primary-color: #2c3e50;
+        --secondary-color: #34495e;
+        --accent-color: #3498db;
+        --text-color: #333;
+        --light-text: #666;
+        --border-color: #e0e0e0;
+        --bg-light: #f8f9fa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+        font-family: 'Roboto', Arial, sans-serif;
+        background: #eef2f6;
+        color: var(--text-color);
+        line-height: 1.4;
+        font-size: 11px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .page {
+        width: 210mm;
+        background: white;
+        margin: 20px auto;
+        padding: 24px 30px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        position: relative;
+    }
+
+    .header-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 18px;
+        border-bottom: 3px solid var(--primary-color);
+        padding-bottom: 14px;
+    }
+
+    .photo img {
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--primary-color);
+        margin-bottom: 10px;
+    }
+
+    .name {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--primary-color);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .role {
+        font-size: 12px;
+        color: var(--secondary-color);
+        margin-top: 4px;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+
+    .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 10px;
+        font-size: 10px;
+        color: var(--light-text);
+        flex-wrap: wrap;
+    }
+
+    .section-title {
+        font-weight: 700;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        font-size: 14px;
+        letter-spacing: 1px;
+        color: var(--primary-color);
+        border-bottom: 2px solid var(--border-color);
+        padding-bottom: 5px;
+        text-transform: uppercase;
+        break-after: avoid-page;
+        page-break-after: avoid;
+    }
+
+    .section p {
+        margin-bottom: 9px;
+        text-align: justify;
+    }
+
+    .job-container {
+        border-left: 2px solid var(--border-color);
+        padding-left: 18px;
+        margin-bottom: 8px;
+    }
+
+    .job {
+        position: relative;
+        margin-bottom: 16px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .job::before {
+        content: '';
+        position: absolute;
+        left: -23px;
+        top: 5px;
+        width: 9px;
+        height: 9px;
+        background: var(--primary-color);
+        border-radius: 50%;
+        border: 2px solid white;
+    }
+
+    .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 3px;
+    }
+
+    .company-name {
+        font-weight: 700;
+        font-size: 13px;
+        color: #222;
+    }
+
+    .job-date {
+        font-size: 9.5px;
+        color: var(--light-text);
+        background: var(--bg-light);
+        padding: 2px 7px;
+        border-radius: 12px;
+        font-weight: 500;
+        white-space: nowrap;
+    }
+
+    .job-role {
+        font-style: italic;
+        color: var(--primary-color);
+        font-weight: 600;
+        font-size: 11px;
+        margin-bottom: 6px;
+        display: block;
+    }
+
+    ul {
+        margin-left: 18px;
+        margin-top: 4px;
+    }
+
+    li {
+        margin-bottom: 4px;
+        line-height: 1.4;
+        color: #444;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+    }
+
+    .skill-column {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .skill-block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .skill-category-title {
+        font-weight: 700;
+        font-size: 11px;
+        margin-bottom: 8px;
+        color: var(--secondary-color);
+        border-left: 4px solid var(--primary-color);
+        padding-left: 12px;
+        text-transform: uppercase;
+    }
+
+    .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .skill {
+        background-color: var(--bg-light);
+        color: var(--primary-color);
+        padding: 4px 9px;
+        border-radius: 20px;
+        font-size: 10px;
+        font-weight: 600;
+        border: 1px solid #dee2e6;
+    }
+
+    .edu-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .edu-item {
+        margin-bottom: 14px;
+        border-left: 3px solid #ced4da;
+        padding-left: 12px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .edu-title {
+        font-weight: 700;
+        font-size: 12px;
+        color: #222;
+    }
+
+    .edu-place {
+        font-size: 11px;
+        color: var(--secondary-color);
+        font-weight: 500;
+        display: block;
+        margin-bottom: 3px;
+    }
+
+    .edu-desc {
+        font-size: 10px;
+        color: var(--light-text);
+    }
+
+    .links-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 9px;
+    }
+
+    .link-item {
+        background: var(--bg-light);
+        border: 1px solid #dee2e6;
+        border-radius: 10px;
+        padding: 8px;
+        text-align: center;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .link-item a {
+        color: var(--primary-color);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 10px;
+        display: block;
+    }
+
+    .course-note {
+        margin-top: 12px;
+        font-size: 11px;
+        border-left: 4px solid var(--primary-color);
+        padding-left: 12px;
+        font-weight: 500;
+        break-inside: avoid;
+    }
+
+    .bottom-panels {
+        display: flex;
+        gap: 22px;
+        margin-top: 14px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .languages-panel { flex: 1; }
+    .personal-panel { flex: 2; }
+
+    .language-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .language { font-size: 11px; }
+
+    .bar {
+        height: 5px;
+        background: #eee;
+        margin-top: 5px;
+        border-radius: 3px;
+        overflow: hidden;
+    }
+
+    .bar span {
+        display: block;
+        height: 100%;
+        background: var(--primary-color);
+    }
+
+    .personal-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        font-size: 10px;
+    }
+
+    .personal-grid div b {
+        display: block;
+        color: var(--secondary-color);
+        margin-bottom: 2px;
+    }
+
+    .aficiones-section {
+        margin-top: 16px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border-color);
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .aficiones-content {
+        font-size: 11px;
+        color: var(--light-text);
+        font-style: italic;
+    }
+
+    .print-actions {
+        position: fixed;
+        right: 30px;
+        bottom: 30px;
+        z-index: 100;
+    }
+
+    .print-button {
+        border: none;
+        border-radius: 50px;
+        background: var(--primary-color);
+        color: #fff;
+        padding: 14px 28px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    @media print {
+        body {
+            background: white;
+        }
+
+        .page {
+            margin: 0;
+            box-shadow: none;
+            width: 210mm;
+        }
+
+        .print-actions {
+            display: none;
+        }
+    }
+
+    @media screen and (max-width: 900px) {
+        .page {
+            width: auto;
+            min-height: auto;
+            margin: 0 0 18px;
+            padding: 20px 16px 28px;
+        }
+
+        .contact-info,
+        .job-header,
+        .bottom-panels {
+            flex-direction: column;
+        }
+
+        .skills-grid,
+        .edu-grid,
+        .links-grid,
+        .personal-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .print-actions {
+            right: 16px;
+            left: 16px;
+            bottom: 16px;
+        }
+
+        .print-button {
+            width: 100%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="print-actions">
+    <button class="print-button" onclick="window.print()">🖨️ Exportar PDF A4</button>
+</div>
+
+<div class="page">
+    <div class="header-container">
+        <div class="photo"><img src="perfil.jpeg" alt="Jose Julio Bohorquez Delgado"></div>
+        <div class="name">Jose Julio Bohorquez Delgado</div>
+        <div class="role">Desarrollador Full Stack Senior</div>
+        <div class="contact-info">
+            <span>📍 Bogotá, Colombia</span>
+            <span>📧 josejbohorquezd@gmail.com</span>
+            <span>📱 +57 317 8773186</span>
+            <span>🔗 jose-bohorquez.github.io</span>
+        </div>
+    </div>
+
+    <div class="section-title" style="margin-top:0">Perfil Profesional</div>
+    <div class="section">
+        <p>Desarrollador Full Stack Senior con más de seis años de experiencia liderando el diseño y ejecución de soluciones tecnológicas de alto impacto. Especialista en la creación de aplicaciones escalables y seguras utilizando una amplia gama de tecnologías (PHP/Laravel, Python, Java, JavaScript, Go). Experto en automatización de procesos BPO mediante IA y bots conversacionales, integrando herramientas como Genesys Cloud, WhatsApp, Selenium y n8n.</p>
+        <p>Mi enfoque combina una sólida base técnica con una mentalidad orientada a resultados, optimizando flujos de trabajo y mejorando la eficiencia operativa mediante la implementación de arquitecturas modernas, desarrollo seguro (SonarQube) y metodologías ágiles (Scrum/Kanban). Comprometido con la excelencia técnica y el aprendizaje continuo.</p>
+    </div>
+
+    <div class="section-title">Experiencia Laboral</div>
+    <div class="job-container">
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Global Servitel</span>
+                <span class="job-date">dic. 2025 - Actualidad</span>
+            </div>
+            <span class="job-role">Desarrollador de Software Full Stack Senior</span>
+            <ul>
+                <li>Liderazgo en el análisis y desarrollo de sistemas web robustos con <b>Laravel</b> (APIs REST, SPA), optimizando la escalabilidad y seguridad.</li>
+                <li>Diseño de bots digitales en <b>Genesys Cloud</b> integrados con WhatsApp para autogestión, reduciendo drásticamente los tickets de soporte.</li>
+                <li>Automatización de procesos corporativos con <b>Python</b> (Selenium, Pandas) integrados con Active Directory y GLPI.</li>
+                <li>Administración de infraestructura en <b>AWS</b> y servidores Linux (Nginx, PostgreSQL), garantizando alta disponibilidad.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Alianza Temporales</span>
+                <span class="job-date">nov. 2024 - nov. 2025</span>
+            </div>
+            <span class="job-role">Desarrollador de Software Full Stack Middle</span>
+            <ul>
+                <li>Implementación de soluciones a medida y bots de autogestión en Genesys Cloud, optimizando la atención al usuario.</li>
+                <li>Desarrollo de scripts de automatización con Python para recolección y análisis de datos (Web Scraping).</li>
+                <li>Gestión de servidores corporativos y aplicación de auditorías de código con <b>SonarQube</b>.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Agenxi (Florida, EEUU - Remoto)</span>
+                <span class="job-date">ago. 2024 - oct. 2024</span>
+            </div>
+            <span class="job-role">Desarrollador Full Stack Middle</span>
+            <ul>
+                <li>Desarrollo integral de plataforma publicitaria utilizando <b>Laravel</b> y <b>Livewire</b>.</li>
+                <li>Maquetación de interfaces responsivas de alta fidelidad desde diseños en <b>Figma</b>.</li>
+                <li>Optimización de flujos de trabajo internos y rendimiento de aplicaciones en producción.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Ingenios SAS</span>
+                <span class="job-date">may. 2024 - jul. 2024</span>
+            </div>
+            <span class="job-role">Desarrollador Full Stack Middle (Servicios)</span>
+            <ul>
+                <li>Creación de más de 10 aplicaciones escalables desde cero, logrando un aumento del 150% en tráfico mediante <b>SEO</b>.</li>
+                <li>Optimización de tiempos de carga en un 30% y reducción de inactividad del sistema en un 25%.</li>
+                <li>Liderazgo técnico y aseguramiento de protocolos de seguridad robustos.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">Esri Colombia</span>
+                <span class="job-date">jun. 2023 - abr. 2024</span>
+            </div>
+            <span class="job-role">Programador de Software Full Stack (Practicante)</span>
+            <ul>
+                <li>Desarrollo de 35+ sitios web personalizados en <b>SharePoint</b> para entidades gubernamentales.</li>
+                <li>Automatización de procesos con <b>PowerApps</b> y formularios dinámicos con ArcGIS.</li>
+                <li>Liderazgo en Aseguramiento de Calidad (QA), ejecutando pruebas de rendimiento y usabilidad.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="company-name">The Jungle Media (Florida, EEUU)</span>
+                <span class="job-date">nov. 2021 - dic. 2022</span>
+            </div>
+            <span class="job-role">Desarrollador Full Stack (Freelance)</span>
+            <ul>
+                <li>Diseño de arquitectura de sistemas (UML) y modelado de bases de datos relacionales.</li>
+                <li>Desarrollo de módulos de facturación, informes y gestión de clientes con <b>PHP</b> y <b>Bootstrap</b>.</li>
+                <li>Implementación de servidores LAMP y elaboración de documentación técnica completa.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section-title">Habilidades Técnicas</div>
+    <div class="skills-grid">
+        <div class="skill-column">
+            <div class="skill-block">
+                <div class="skill-category-title">Lenguajes de Programación</div>
+                <div class="skills-list">
+                    <span class="skill">PHP</span><span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">Java</span><span class="skill">C#</span><span class="skill">Go</span><span class="skill">Dart</span><span class="skill">SQL</span><span class="skill">HTML5/CSS3</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Frameworks & Web</div>
+                <div class="skills-list">
+                    <span class="skill">Laravel</span><span class="skill">Livewire</span><span class="skill">Spring Boot</span><span class="skill">Django</span><span class="skill">Node.js</span><span class="skill">React</span><span class="skill">Vue.js</span><span class="skill">Next.js</span><span class="skill">Flutter</span><span class="skill">Tailwind</span><span class="skill">Bootstrap</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Bases de Datos</div>
+                <div class="skills-list">
+                    <span class="skill">PostgreSQL</span><span class="skill">MySQL</span><span class="skill">MariaDB</span><span class="skill">MongoDB</span><span class="skill">Cassandra</span><span class="skill">BigQuery</span>
+                </div>
+            </div>
+        </div>
+        <div class="skill-column">
+            <div class="skill-block">
+                <div class="skill-category-title">Cloud & DevOps</div>
+                <div class="skills-list">
+                    <span class="skill">AWS</span><span class="skill">GCP</span><span class="skill">Azure</span><span class="skill">Docker</span><span class="skill">Kubernetes</span><span class="skill">Linux</span><span class="skill">CI/CD</span><span class="skill">Proxmox</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Automatización & IA</div>
+                <div class="skills-list">
+                    <span class="skill">Genesys Cloud</span><span class="skill">VAPI AI</span><span class="skill">n8n</span><span class="skill">Make</span><span class="skill">Selenium</span><span class="skill">Web Scraping</span><span class="skill">OpenAI</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-category-title">Herramientas & Otros</div>
+                <div class="skills-list">
+                    <span class="skill">Git/GitHub</span><span class="skill">PowerApps</span><span class="skill">SharePoint</span><span class="skill">GLPI</span><span class="skill">SonarQube</span><span class="skill">QA Testing</span><span class="skill">Scrum</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">Educación</div>
+    <div class="edu-grid">
+        <div class="edu-item">
+            <span class="edu-title">Ingeniería de Sistemas</span>
+            <span class="edu-place">Universidad del Tolima (UT) — En curso (2029)</span>
+            <div class="edu-desc">Enfoque en arquitectura de software, gestión de proyectos TI y sistemas distribuidos.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Tecnólogo en ADSO</span>
+            <span class="edu-place">SENA CEET — 2026</span>
+            <div class="edu-desc">Análisis de requisitos (BPMN), Diseño UML, desarrollo de APIs REST seguras y bases de datos NoSQL.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Ciberseguridad (Certificación Profesional)</span>
+            <span class="edu-place">Google / Coursera — 2024</span>
+            <div class="edu-desc">Protección de activos digitales, análisis de vulnerabilidades y respuesta ante incidentes.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Bootcamp Full Stack Development</span>
+            <span class="edu-place">Oracle Next Education + Alura Latam — 2023</span>
+            <div class="edu-desc">Especialización en Java, Spring Boot y desarrollo Front-end moderno.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Técnico de Sistemas</span>
+            <span class="edu-place">SENA CDM — 2016</span>
+            <div class="edu-desc">Administración de servidores, redes, virtualización (VMware) y mantenimiento de hardware.</div>
+        </div>
+        <div class="edu-item">
+            <span class="edu-title">Técnico en Programación</span>
+            <span class="edu-place">SENA CEET — 2024</span>
+            <div class="edu-desc">Fundamentos de programación y desarrollo de aplicaciones web iniciales.</div>
+        </div>
+    </div>
+
+    <div class="section-title">Enlaces & Certificaciones</div>
+    <div class="links-grid">
+        <div class="link-item"><a href="https://jose-bohorquez.github.io/" target="_blank">🌐 Portafolio Web</a></div>
+        <div class="link-item"><a href="https://www.credly.com/badges/7998e519-dbd7-47ca-8586-9e5776fbb227" target="_blank">🛡️ Genesys Certified</a></div>
+        <div class="link-item"><a href="https://github.com/Jose-Bohorquez" target="_blank">💻 GitHub Profile</a></div>
+        <div class="link-item"><a href="https://coursera.org/share/fffe81c147ef059c9f63a99b83bb2c34" target="_blank">🔐 Cybersecurity Google</a></div>
+        <div class="link-item"><a href="https://app.aluracursos.com/user/bd567358546/program/6/certificate" target="_blank">🎓 Oracle + Alura</a></div>
+        <div class="link-item"><a href="https://ed.team/u/josejuliobohorquezdelgado/certificados" target="_blank">📜 EdTeam Certs</a></div>
+    </div>
+
+    <div class="course-note">CERTIFICACIÓN ADICIONAL: Ciberseguridad — MinTIC / OEA (2024)</div>
+
+    <div class="bottom-panels">
+        <div class="languages-panel">
+            <div class="section-title" style="margin-top:0">Idiomas</div>
+            <div class="language-container">
+                <div class="language">
+                    <span>Español (Nativo)</span>
+                    <div class="bar"><span style="width:100%"></span></div>
+                </div>
+                <div class="language">
+                    <span>Inglés (B1 - Técnico)</span>
+                    <div class="bar"><span style="width:50%"></span></div>
+                </div>
+            </div>
+        </div>
+        <div class="personal-panel">
+            <div class="section-title" style="margin-top:0">Datos Personales</div>
+            <div class="personal-grid">
+                <div><b>Nacionalidad</b>Colombiano</div>
+                <div><b>Licencia</b>A2 (Moto)</div>
+                <div><b>Ubicación</b>Bogotá D.C.</div>
+                <div><b>Disponibilidad</b>Inmediata</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="aficiones-section">
+        <div class="aficiones-content">
+            <b>Aficiones:</b> Dedicación constante al estudio de nuevas tecnologías, inteligencia artificial aplicada y desarrollo de proyectos personales (side projects) para la resolución de problemas cotidianos.
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
