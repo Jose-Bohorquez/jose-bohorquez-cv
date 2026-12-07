@@ -8,22 +8,15 @@ Options -Indexes -MultiViews
   Header set X-Content-Type-Options "nosniff"
 </IfModule>
 
-# Bloquear acceso a archivos que no sean ingest.php y ver.php
-<FilesMatch "^(?!(ingest|ver)\.php$)">
-  <IfModule mod_authz_core.c>
-    Require all denied
-  </IfModule>
-  <IfModule !mod_authz_core.c>
-    Deny from all
-  </IfModule>
-</FilesMatch>
-
-# Permitir ingest.php y ver.php
-<Files ~ "^(ingest|ver)\.php$">
-  <IfModule mod_authz_core.c>
-    Require all granted
-  </IfModule>
-  <IfModule !mod_authz_core.c>
-    Allow from all
-  </IfModule>
+# Proteger archivos sensibles
+<Files "config.php">
+  Require all denied
 </Files>
+
+<Files "README.md">
+  Require all denied
+</Files>
+
+<FilesMatch "\.jsonl?$">
+  Require all denied
+</FilesMatch>
