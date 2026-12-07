@@ -10,7 +10,7 @@ return [
     // Viewer HTTP Basic Auth
     'viewer' => [
         'user' => 'admin',
-        'hash' => '$2y$10$YJFqRlPKvzSPH3qYRvWlbuyL.MIvFJKJL.MIvFJKJL.MIvFJKJL.Mi', // password: Monitor2026
+        'hash' => '$2b$10$JkQGGraMc7kmFwPSPmqp.OknUPUmx2j2PY8I0QykQjbAnpdaiFDci', // password: Monitor2026
     ],
 
     // Almacenamiento y retención
