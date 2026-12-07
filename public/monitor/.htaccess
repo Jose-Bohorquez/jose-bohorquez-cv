@@ -1,0 +1,18 @@
+# Monitor de logs — Seguridad
+
+Options -Indexes -MultiViews
+
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex"
+  Header set X-Frame-Options "DENY"
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Permitir solo ingest.php y ver.php, rechazar todo lo demás
+<FilesMatch "\.(php|json|txt)$">
+  Deny from all
+</FilesMatch>
+
+<Files ~ "(ingest|ver)\.php$">
+  Allow from all
+</Files>
