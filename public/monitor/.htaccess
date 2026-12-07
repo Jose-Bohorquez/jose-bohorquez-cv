@@ -8,6 +8,11 @@ Options -Indexes -MultiViews
   Header set X-Content-Type-Options "nosniff"
 </IfModule>
 
+# Permitir ingest.php y ver.php
+<Files ~ "^(ingest|ver)\.php$">
+  Require all granted
+</Files>
+
 # Proteger archivos sensibles
 <Files "config.php">
   Require all denied
