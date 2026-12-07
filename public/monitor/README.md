@@ -9,7 +9,9 @@ Receptor mínimo de logs de eventos de seguridad desde WordPress (mu-plugin). Re
 
 ## Endpoints
 
-### Receptor (POST)
+### 1. PUSH — Receptor de logs (POST)
+WordPress ENVÍA eventos cada X minutos automáticamente.
+
 ```
 POST https://jose-bohorquez.online/monitor/ingest.php
 Content-Type: application/json
@@ -34,7 +36,29 @@ Respuestas:
 - `400` JSON inválido
 - `405` Método no POST
 
-### Viewer (GET)
+### 2. PULL — Solicitar logs on-demand (GET)
+Monitor SOLICITA logs ya mismo desde WordPress.
+
+```
+GET https://jose-bohorquez.online/monitor/pull.php
+  ?site=researchpharmaceutical.com
+  &limit=100
+  &days=1
+  &type=login
+
+# Auth: HTTP Basic (admin/Monitor2026) O token HMAC
+# Token: timestamp.signature
+#   signature = HMAC-SHA256(site.timestamp, secret)
+```
+
+Respuestas:
+- `200 {"ok":true,"logs":[...],"heartbeat":{...}}`
+- `401` Auth inválida
+- `405` Método no GET
+
+### 3. Viewer (GET)
+Interfaz visual protegida.
+
 ```
 GET https://jose-bohorquez.online/monitor/ver.php
   ?site=researchpharmaceutical.com
